@@ -128,7 +128,7 @@ export const projects: Project[] = [
       "Platform web cerdas berbasis Artificial Intelligence (AI) dengan vLLM yang dirancang untuk mempercepat dan memvalidasi proses telaah dokumen Term of Reference (TOR) serta Rencana Anggaran Biaya (RAB) perencanaan proyek kementerian secara otomatis dan akurat.",
     features: [
       "AI vLLM Assisted Document Review",
-      "Analisis Keselarasan TOR & RAB",
+      "Analisis Keselarasan & Checklist TOR & RAB",
       "Digitalisasi Perencanaan & Penganggaran",
       "Validasi Kelayakan Anggaran Otomatis",
       "Dashboard Pemantauan Dokumen",
