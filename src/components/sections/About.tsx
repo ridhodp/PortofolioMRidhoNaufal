@@ -3,7 +3,7 @@ import Section from "@/components/ui/Section";
 import InfoList from "@/components/ui/InfoList";
 
 const infoItems = [
-  { label: "Pendidikan", value: "S1 Teknik Informatika UAD (Cumlaude)" },
+  { label: "Pendidikan", value: "S1 Teknik Informatika UAD" },
   { label: "Fokus Minat", value: "Web Development, Cyber Security, Data & AI" },
   { label: "Domisili", value: personalInfo.location },
 ];
