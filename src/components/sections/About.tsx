@@ -23,7 +23,7 @@ export default function About() {
           Berfokus pada Web Development, Cyber Security & Penetration Testing, serta Data dan Artificial Intelligence. Memiliki keahlian dalam pengembangan aplikasi berbasis web, pengelolaan database relasional, analisis keamanan siber, implementasi cloud computing (GCP), hingga pemanfaatan AI vLLM untuk otomasi telaah dokumen perencanaan. Didukung sertifikasi <strong className="font-medium text-text-primary">CCEP, Data Science Essentials, dan Data Analytics Essentials (Cisco)</strong>.
         </p>
         <p>
-          Didukung rekam jejak sebagai <strong className="font-medium text-text-primary">Asisten Laboratorium Praktikum Sistem Terdistribusi UAD</strong> dan kepemimpinan sebagai <strong className="font-medium text-text-primary">Manager Esport Divisi Game PUBGM UAD</strong> yang berhasil meraih Juara 3 Nasional. Memiliki kemampuan problem solving, analytical thinking, komunikasi, serta adaptasi yang cepat terhadap teknologi baru.
+          Didukung rekam jejak sebagai <strong className="font-medium text-text-primary">Asisten Laboratorium Praktikum Sistem Terdistribusi UAD</strong> dan kepemimpinan sebagai <strong className="font-medium text-text-primary">Manager Divisi Game PUBGM Esport UAD</strong> yang berhasil meraih Juara 3 Nasional. Memiliki kemampuan problem solving, analytical thinking, komunikasi, serta adaptasi yang cepat terhadap teknologi baru.
         </p>
       </div>
 
