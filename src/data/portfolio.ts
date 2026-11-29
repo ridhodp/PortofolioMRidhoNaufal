@@ -57,7 +57,7 @@ export const experiences: Experience[] = [
     location: "Kota Adm. Jakarta Pusat, DKI Jakarta, Indonesia",
     period: "September 2026 - Maret 2027",
     description:
-      "Peserta Maganghub Batch 2 yang berfokus pada digitalisasi perencanaan dan kemitraan, serta membangun website AI untuk review dokumen TOR dan RAB Kementerian Komunikasi dan Digital Republik Indonesia, mulai dari antarmuka React dan TypeScript, backend Python dan FastAPI, hybrid search dengan PostgreSQL + pgvector, hingga model AI yang dijalankan secara lokal/offline melalui vLLM.",
+      "Peserta Maganghub Batch 2 yang berfokus pada digitalisasi perencanaan dan kemitraan, serta membangun website AI untuk review dokumen TOR dan RAB Kementerian Komunikasi dan Digital Republik Indonesia.",
     responsibilities: [
       "Membangun website AI review dokumen TOR dan RAB Kementerian Komunikasi dan Digital Republik Indonesia dengan React dan TypeScript, dibundel menggunakan Vite dan ditata dengan Tailwind CSS.",
       "Menampilkan dokumen PDF dan menyorot kutipan bukti hasil AI langsung di halaman menggunakan PDF.js.",
