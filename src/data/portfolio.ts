@@ -24,7 +24,7 @@ export const personalInfo: PersonalInfo = {
     "Cloud Computing & AI Specialist",
   ],
   summary:
-    "Lulusan S1 Teknik Informatika Universitas Ahmad Dahlan dengan predikat Cumlaude (IPK 3.54/4.00). Berpengalaman sebagai Penelaah Teknis Kebijakan (Digitalisasi Perencanaan dan Kemitraan) di Biro Perencanaan Kementerian Komunikasi dan Digital RI (Komdigi) serta Junior Web Developer Intern di Bidang TIK Diskominfostaper Kab. Karimun. Memiliki keahlian dalam pengembangan aplikasi berbasis web, pengelolaan database relasional, analisis keamanan siber (Penetration Testing), cloud computing (GCP), hingga Artificial Intelligence (AI LLM) untuk otomasi telaah dokumen perencanaan (TOR & RAB).",
+    "Lulusan S1 Teknik Informatika Universitas Ahmad Dahlan berpredikat Cumlaude (IPK 3.54/4.00). Berpengalaman sebagai Penelaah Teknis Kebijakan di Biro Perencanaan Kementerian Komunikasi dan Digital RI dalam mengembangkan website berbasis AI LLM untuk review dokumen TOR & RAB, serta Junior Web Developer Intern di Diskominfostaper Kab. Karimun dalam membangun Sistem Buku Tamu Digital. Berfokus pada Web Development, Cyber Security & Penetration Testing, serta Data dan Artificial Intelligence, didukung sertifikasi Data Science, Data Analytics (Cisco), dan CCEP.",
   email: "ridhopakpahan@gmail.com",
   phone: "085229989866",
   phoneUrl: "https://wa.me/6285229989866",
