@@ -231,6 +231,7 @@ export const skillCategories: SkillCategory[] = [
       "Artificial Intelligence (AI)",
       "AI Engineer",
       "vLLM (AI Model Serving)",
+      "Natural Language Processing (NLP)",
       "Python",
       "Google Cloud Platform (GCP)",
       "Cloud Computing",
