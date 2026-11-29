@@ -59,7 +59,7 @@ export const experiences: Experience[] = [
     description:
       "Peserta Maganghub Batch 2 yang berfokus pada digitalisasi perencanaan dan kemitraan, serta terlibat dalam perancangan dan pengembangan aplikasi berbasis AI LLM untuk otomasi review dokumen pemerintah.",
     responsibilities: [
-      "Membangun antarmuka web dengan React dan TypeScript, dibundel menggunakan Vite dan ditata dengan Tailwind CSS.",
+      "Membangun website AI review dokumen TOR dan RAB Kementerian Komunikasi dan Digital Republik Indonesia dengan React dan TypeScript, dibundel menggunakan Vite dan ditata dengan Tailwind CSS.",
       "Menampilkan dokumen PDF dan menyorot kutipan bukti hasil AI langsung di halaman menggunakan PDF.js.",
       "Mengembangkan REST API dan worker pemrosesan antrean dengan Python dan FastAPI.",
       "Memodelkan dan mengelola basis data menggunakan SQLAlchemy beserta migrasi skemanya.",
