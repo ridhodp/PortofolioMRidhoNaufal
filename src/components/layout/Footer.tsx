@@ -28,7 +28,7 @@ export default function Footer() {
           </a>
         </div>
         <p className="text-center text-sm text-text-muted">
-          &copy; {currentYear} {personalInfo.name}, S.Kom.
+          &copy; {currentYear} Mr IT Boy&apos;s.
         </p>
       </div>
     </footer>
