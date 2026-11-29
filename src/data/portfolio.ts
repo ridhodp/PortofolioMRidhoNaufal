@@ -121,13 +121,13 @@ export const experiences: Experience[] = [
 export const projects: Project[] = [
   {
     id: "ai-tor-rab-review",
-    title: "Website Review Dokumen TOR & RAB Berbasis AI LLM",
+    title: "Website Review Dokumen TOR & RAB Berbasis AI vLLM",
     category: "AI & Web Application",
     organization: "Biro Perencanaan Kementerian Komunikasi dan Digital RI",
     description:
-      "Platform web cerdas berbasis Artificial Intelligence Large Language Model (AI LLM) yang dirancang untuk mempercepat dan memvalidasi proses telaah dokumen Term of Reference (TOR) serta Rencana Anggaran Biaya (RAB) perencanaan proyek kementerian secara otomatis dan akurat.",
+      "Platform web cerdas berbasis Artificial Intelligence (AI) dengan vLLM yang dirancang untuk mempercepat dan memvalidasi proses telaah dokumen Term of Reference (TOR) serta Rencana Anggaran Biaya (RAB) perencanaan proyek kementerian secara otomatis dan akurat.",
     features: [
-      "AI LLM Assisted Document Review",
+      "AI vLLM Assisted Document Review",
       "Analisis Keselarasan TOR & RAB",
       "Digitalisasi Perencanaan & Penganggaran",
       "Validasi Kelayakan Anggaran Otomatis",
@@ -230,7 +230,7 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       "Artificial Intelligence (AI)",
       "AI Engineer",
-      "Large Language Models (LLM)",
+      "vLLM (AI Model Serving)",
       "Python",
       "Google Cloud Platform (GCP)",
       "Cloud Computing",
