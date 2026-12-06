@@ -12,7 +12,7 @@ export default function Experience() {
   return (
     <Section
       id="experience"
-      title="Pengalaman"
+      title="Pengalaman Kerja & Organisasi"
       subtitle="Pengalaman profesional, akademik, serta komunitas/organisasi yang membentuk karier saya."
     >
       <ol className="divide-y">
