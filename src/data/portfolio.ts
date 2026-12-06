@@ -81,6 +81,10 @@ export const experiences: Experience[] = [
     responsibilities: [
       "Membantu dosen mengawasi jalannya praktikum.",
       "Mendampingi praktikan atau mahasiswa praktikum.",
+      "Menyiapkan lingkungan dan perangkat praktikum sebelum sesi dimulai.",
+      "Menjelaskan konsep sistem terdistribusi seperti arsitektur client-server dan komunikasi antar proses kepada praktikan.",
+      "Membantu praktikan mengatasi kendala teknis saat menjalankan dan men-debug program praktikum.",
+      "Memeriksa dan menilai laporan serta tugas praktikum mahasiswa.",
     ],
     type: "academic",
   },
