@@ -234,6 +234,7 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       "Artificial Intelligence (AI)",
       "AI Engineer",
+      "Large Language Model (LLM)",
       "vLLM (AI Model Serving)",
       "Natural Language Processing (NLP)",
       "Python",
