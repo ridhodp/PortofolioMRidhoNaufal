@@ -11,6 +11,7 @@ import Certificates from "@/components/sections/Certificates";
 import Achievement from "@/components/sections/Achievement";
 import Contact from "@/components/sections/Contact";
 import BackToTop from "@/components/ui/BackToTop";
+import AccessibilityMenu from "@/components/ui/AccessibilityMenu";
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
       <Contact />
       <Footer />
       <BackToTop />
+      <AccessibilityMenu />
     </>
   );
 }

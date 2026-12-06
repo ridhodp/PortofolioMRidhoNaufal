@@ -15,7 +15,8 @@ const mono = JetBrains_Mono({
 });
 
 // Runs before paint so a saved light theme doesn't flash dark first.
-const themeScript = `try{if(localStorage.getItem("theme")==="light")document.documentElement.classList.add("light")}catch(e){}`;
+// Also restores the accessibility settings saved by AccessibilityMenu.
+const themeScript = `try{var d=document.documentElement;if(localStorage.getItem("theme")==="light")d.classList.add("light");var a=JSON.parse(localStorage.getItem("a11y")||"{}");if(a.fontScale&&a.fontScale!==100)d.style.fontSize=a.fontScale+"%";var m={contrast:"a11y-contrast",links:"a11y-links",spacing:"a11y-spacing",readableFont:"a11y-font",noMotion:"a11y-motion"};for(var k in m)if(a[k])d.classList.add(m[k])}catch(e){}`;
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -79,6 +80,12 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className={`${inter.variable} ${mono.variable} font-sans`}>
+        <a
+          href="#home"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-accent-contrast"
+        >
+          Lewati ke konten utama
+        </a>
         <main className="min-h-screen">{children}</main>
       </body>
     </html>

@@ -105,3 +105,55 @@
     scroll-behavior: auto;
   }
 }
+
+/* ---- Accessibility menu (classes set on <html> by AccessibilityMenu) ---- */
+
+html.a11y-contrast,
+html.light.a11y-contrast {
+  --bg: 0 0 0;
+  --bg-2: 0 0 0;
+  --line: 255 255 255;
+  --fg: 255 255 255;
+  --fg-2: 255 255 255;
+  --fg-3: 235 235 235;
+  --accent: 255 221 0;
+  --accent-contrast: 0 0 0;
+  --card-shadow: 0 0 #0000;
+  color-scheme: dark;
+}
+
+html.a11y-contrast body {
+  background-image: none;
+}
+
+html.a11y-contrast img {
+  filter: contrast(1.1);
+}
+
+html.a11y-links a {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+html.a11y-spacing :where(p, li, dd, dt, blockquote, td, label) {
+  line-height: 1.9 !important;
+  letter-spacing: 0.06em !important;
+  word-spacing: 0.16em !important;
+}
+
+html.a11y-font body,
+html.a11y-font body * {
+  font-family: Verdana, Tahoma, "Segoe UI", Arial, sans-serif !important;
+}
+
+html.a11y-motion *,
+html.a11y-motion *::before,
+html.a11y-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+html.a11y-motion {
+  scroll-behavior: auto;
+}
