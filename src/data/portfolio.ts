@@ -208,6 +208,8 @@ export const skillCategories: SkillCategory[] = [
       "Building Website",
       "CRUD Development",
       "Database Management",
+      "MySQL",
+      "PostgreSQL",
       "Frontend Developer",
       "Backend Developer",
       "Fullstack Developer",
