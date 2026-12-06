@@ -93,7 +93,7 @@ export const experiences: Experience[] = [
     description:
       "Mengembangkan Sistem Informasi Buku Tamu Digital berbasis website di Bidang TIK untuk memodernisasi pencatatan data tamu kedinasan.",
     responsibilities: [
-      "Membangun buku tamu digital dengan arsitektur CRUD yang menggantikan pencatatan kunjungan manual.",
+      "Membangun buku tamu digital berbasis website dengan arsitektur CRUD yang menggantikan pencatatan kunjungan manual.",
       "Merancang database MySQL untuk mengelola data kunjungan tamu, akun pengguna, dan konten website.",
       "Membuat laporan kunjungan dengan filter waktu dan bidang, yang bisa diekspor ke PDF.",
       "Mengembangkan panel admin untuk mengubah isi website tanpa mengubah kode.",
