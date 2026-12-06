@@ -211,6 +211,8 @@ export const skillCategories: SkillCategory[] = [
       "Frontend Developer",
       "Backend Developer",
       "Fullstack Developer",
+      "Laravel Framework",
+      "React Framework",
       "Docker",
       "MobaXterm",
     ],
