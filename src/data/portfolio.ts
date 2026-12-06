@@ -136,6 +136,7 @@ export const projects: Project[] = [
       "Digitalisasi Perencanaan & Penganggaran",
       "Validasi Kelayakan Anggaran Otomatis",
       "Dashboard Pemantauan Dokumen",
+      "Database PostgreSQL",
     ],
     repositoryUrl: "#",
     liveDemoUrl: "#",
