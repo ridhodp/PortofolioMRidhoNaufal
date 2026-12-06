@@ -55,7 +55,7 @@ export const experiences: Experience[] = [
     role: "Penelaah Teknis Kebijakan (Digitalisasi Perencanaan dan Kemitraan)",
     organization: "Biro Perencanaan Kementerian Komunikasi dan Digital RI",
     location: "Kota Adm. Jakarta Pusat, DKI Jakarta, Indonesia",
-    period: "September 2026 - Maret 2027",
+    period: "September 2026 - Sekarang",
     description:
       "Peserta Maganghub Batch 2 yang berfokus pada digitalisasi perencanaan dan kemitraan, serta membangun website AI untuk review dokumen TOR dan RAB Kementerian Komunikasi dan Digital Republik Indonesia.",
     responsibilities: [
