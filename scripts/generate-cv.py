@@ -217,8 +217,8 @@ for left, right, sub in [
 
 # ---- Training -----------------------------------------------------------------
 section("PELATIHAN")
-row("Metodologi Pelatihan - Awareness Dasar K3 (Keselamatan dan Kesehatan Kerja)", "Agustus 2026 - Agustus 2030", "Ahmad Dahlan Training Center (adtc)")
-row("Metodologi Pelatihan - Awareness QHSE (Quality, Health, Safety, and Environment)", "Agustus 2026 - Agustus 2030", "Ahmad Dahlan Training Center (adtc)")
+row("Metodologi Pelatihan - Awareness Dasar K3 (Keselamatan dan Kesehatan Kerja)", "Agustus 2026", "Ahmad Dahlan Training Center (adtc)")
+row("Metodologi Pelatihan - Awareness QHSE (Quality, Health, Safety, and Environment)", "Agustus 2026", "Ahmad Dahlan Training Center (adtc)")
 
 # ---- Achievements -------------------------------------------------------------
 section("PENCAPAIAN")
