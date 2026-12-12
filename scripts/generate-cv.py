@@ -31,6 +31,9 @@ left_s = ParagraphStyle("left", fontName="Arial-Bold", fontSize=BODY, leading=12
 right_s = ParagraphStyle("right", fontName="Arial-Bold", fontSize=BODY, leading=12, alignment=TA_RIGHT)
 sub_s = ParagraphStyle("sub", fontName="Arial-Italic", fontSize=BODY, leading=12)
 desc_s = ParagraphStyle("desc", fontName="Arial", fontSize=BODY, leading=12.6, alignment=TA_JUSTIFY, leftIndent=8 * mm)
+bullet_s = ParagraphStyle(
+    "bullet", parent=desc_s, leftIndent=11 * mm, bulletIndent=7.5 * mm, bulletFontName="Arial", spaceAfter=1.5,
+)
 skills_s = ParagraphStyle("skills", fontName="Arial", fontSize=BODY, leading=12.6, alignment=TA_JUSTIFY)
 
 W = letter[0] - 2 * 25 * mm - 12  # frame has 6pt padding on each side
@@ -56,19 +59,21 @@ def row(left, right, sub=None, desc=None):
     head = [t]
     if sub:
         head.append(Paragraph(sub, sub_s))
-    if desc:
-        # Keep the heading with the start of its text, but let long text run onto the next page.
-        story.append(KeepTogether(head + [Paragraph(desc, desc_s)]) if len(desc) < 500 else KeepTogether(head))
-        if len(desc) >= 500:
-            story.append(Paragraph(desc, desc_s))
+    if isinstance(desc, list):
+        # One "-" line per duty; the heading stays with the first line, the rest may run onto the next page.
+        bullets = [Paragraph(item, bullet_s, bulletText="-") for item in desc]
+        story.append(KeepTogether(head + bullets[:1]))
+        story.extend(bullets[1:])
+    elif desc:
+        story.append(KeepTogether(head + [Paragraph(desc, desc_s)]))
     else:
         story.append(KeepTogether(head))
     story.append(Spacer(1, 7))
 
 
 def joined(items):
-    """The original CV writes duties as one comma-joined paragraph."""
-    return ", ".join(i.rstrip(".") for i in items) + "."
+    """Duties as a "-" list, each item ending with a period."""
+    return [i.rstrip(".") + "." for i in items]
 
 
 # ---- Header -----------------------------------------------------------------
