@@ -205,12 +205,12 @@ for label, items in skills:
 # ---- Certifications -----------------------------------------------------------
 section("SERTIFIKASI")
 for left, right, sub in [
-    ("Certified Cybersecurity Educator Professional (CCEP)", "Oktober 2026 - Oktober 2030", "Red Team Leaders Cybersecurity Training"),
-    ("Data Science Essentials with Python", "Oktober 2026 - Oktober 2030", "CISCO Networking Academy"),
-    ("Data Analytics Essentials", "Oktober 2026 - Oktober 2030", "CISCO Networking Academy"),
-    ("Sertifikat TOEFL", "Juni 2026 - Juni 2027", "Ahmad Dahlan Language Center (ADLC)"),
     ("Sertifikat Lulus Tepat Waktu", "29 Oktober 2026", "Fakultas Teknologi Industri, Universitas Ahmad Dahlan"),
+    ("Certified Cybersecurity Educator Professional (CCEP)", "Oktober 2026", "Red Team Leaders Cybersecurity Training"),
+    ("Data Science Essentials with Python", "Oktober 2026", "CISCO Networking Academy"),
+    ("Data Analytics Essentials", "Oktober 2026", "CISCO Networking Academy"),
     ("Sertifikat Asisten Praktikum", "Juli 2026", "Laboratorium Komputer S1 Informatika Universitas Ahmad Dahlan"),
+    ("Sertifikat TOEFL", "Juni 2026 - Juni 2027", "Ahmad Dahlan Language Center (ADLC)"),
     ("Sertifikat Praktek Magang", "November 2025", "Diskominfostaper Kabupaten Karimun"),
 ]:
     row(left, right, sub)
