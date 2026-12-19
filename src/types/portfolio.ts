@@ -37,6 +37,8 @@ export interface Project {
   features: string[];
   repositoryUrl: string;
   liveDemoUrl: string;
+  /** Short note shown next to the live preview button, e.g. that a login is needed. */
+  liveDemoNote?: string;
   imageUrl: string;
 }
 

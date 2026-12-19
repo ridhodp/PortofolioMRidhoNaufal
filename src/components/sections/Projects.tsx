@@ -1,5 +1,6 @@
 import { projects } from "@/data/portfolio";
 import Section from "@/components/ui/Section";
+import { ExternalLinkIcon } from "@/components/ui/icons";
 
 export default function Projects() {
   return (
@@ -28,6 +29,24 @@ export default function Projects() {
                 <li key={feature}>{feature}</li>
               ))}
             </ul>
+
+            {project.liveDemoUrl && project.liveDemoUrl !== "#" && (
+              <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
+                <a
+                  href={project.liveDemoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary"
+                >
+                  <ExternalLinkIcon className="h-4 w-4" />
+                  Live Preview
+                  <span className="sr-only"> {project.title} (membuka tab baru)</span>
+                </a>
+                {project.liveDemoNote && (
+                  <p className="text-xs text-text-muted">{project.liveDemoNote}</p>
+                )}
+              </div>
+            )}
           </li>
         ))}
       </ol>
