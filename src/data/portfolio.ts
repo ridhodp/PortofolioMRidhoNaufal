@@ -185,7 +185,7 @@ export const projects: Project[] = [
       "Analisis Risiko & Laporan Rekomendasi (detail teknologi tersedia sesuai permintaan)",
     ],
     repositoryUrl: "#",
-    liveDemoUrl: "#",
+    liveDemoUrl: "https://drive.google.com/drive/folders/1j_mVux5lwBWRLQqj58uolqxLtFPLjdP_?hl=en",
     imageUrl: "/projects/pentest.svg",
   },
 ];
