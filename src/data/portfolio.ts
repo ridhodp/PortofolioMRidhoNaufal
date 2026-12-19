@@ -144,7 +144,7 @@ export const projects: Project[] = [
       "Human-in-the-Loop dengan Jejak Audit & Kontrol Akses Berbasis Peran",
       "Deploy ke VPS dengan Docker Compose, Caddy & GitHub Actions",
     ],
-    repositoryUrl: "#",
+    repositoryUrl: "https://github.com/ridhodp/AITF-AI-Review-TOR-dan-RAB-Maganghub",
     liveDemoUrl: "https://jeli-reviu-tor-rab-demo.vercel.app",
     liveDemoNote: "Demo dengan data contoh; klik Masuk lalu pilih peran (Satuan Kerja, ROCAN, atau Super Admin) tanpa akun.",
     imageUrl: "/projects/tor-rab/landing.webp",
