@@ -177,7 +177,7 @@ section("PENDIDIKAN")
 row(
     "S1 - UNIVERSITAS AHMAD DAHLAN, Kab. Bantul, Daerah Istimewa Yogyakarta, Indonesia",
     "2022 - 2026",
-    "Teknik Informatika, Fakultas Teknologi Industri - IPK 3.54/4.00 (Cumlaude)",
+    "Teknik Informatika, Fakultas Teknologi Industri<br/>IPK 3.54/4.00 (Cumlaude)",
 )
 row(
     "SMA atau Sederajat - SMAN 1 Karimun, Kab. Karimun, Kepulauan Riau, Indonesia",
