@@ -186,7 +186,7 @@ row(
 )
 
 # ---- Research -----------------------------------------------------------------
-section("PENELITIAN")
+section("PENELITIAN TUGAS AKHIR")
 row(
     "Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES",
     "2025 - 2026",
