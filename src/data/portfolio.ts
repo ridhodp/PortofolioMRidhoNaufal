@@ -145,7 +145,8 @@ export const projects: Project[] = [
       "Deploy ke VPS dengan Docker Compose, Caddy & GitHub Actions",
     ],
     repositoryUrl: "#",
-    liveDemoUrl: "http://187.124.141.143:8081",
+    liveDemoUrl: "https://jeli-reviu-tor-rab-demo.vercel.app",
+    liveDemoNote: "Demo dengan data contoh; klik Masuk lalu pilih peran (Satuan Kerja, ROCAN, atau Super Admin) tanpa akun.",
     imageUrl: "/projects/tor-rab/landing.webp",
   },
   {
