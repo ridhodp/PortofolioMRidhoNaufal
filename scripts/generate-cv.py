@@ -34,8 +34,6 @@ desc_s = ParagraphStyle("desc", fontName="Arial", fontSize=BODY, leading=12.6, a
 bullet_s = ParagraphStyle(
     "bullet", parent=desc_s, leftIndent=11 * mm, bulletIndent=7.5 * mm, bulletFontName="Arial", spaceAfter=1.5,
 )
-# Link lines: left-aligned so long URLs do not stretch the word spacing.
-link_s = ParagraphStyle("link", parent=bullet_s, alignment=0)
 skills_s = ParagraphStyle("skills", fontName="Arial", fontSize=BODY, leading=12.6, alignment=TA_JUSTIFY)
 
 W = letter[0] - 2 * 25 * mm - 12  # frame has 6pt padding on each side
@@ -49,7 +47,7 @@ def section(title):
     story.append(HRFlowable(width="100%", thickness=0.7, color="black", spaceBefore=2, spaceAfter=8))
 
 
-def row(left, right, sub=None, desc=None, links=None):
+def row(left, right, sub=None, desc=None):
     t = Table([[Paragraph(left, left_s), Paragraph(right, right_s)]], colWidths=[W * 0.70, W * 0.30])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
@@ -64,7 +62,6 @@ def row(left, right, sub=None, desc=None, links=None):
     if isinstance(desc, list):
         # One "-" line per duty; the heading stays with the first line, the rest may run onto the next page.
         bullets = [Paragraph(item, bullet_s, bulletText="-") for item in desc]
-        bullets += [Paragraph(item, link_s, bulletText="-") for item in links or []]
         story.append(KeepTogether(head + bullets[:1]))
         story.extend(bullets[1:])
     elif desc:
@@ -186,14 +183,9 @@ row(
     "Testing, Web Application Security, Vulnerability Assessment, serta Security Analysis &amp; Hardening.",
 )
 
-# ---- Projects -----------------------------------------------------------------
-def link(url):
-    """Clickable URL, shown without the scheme."""
-    return f'<link href="{url}" color="blue">{url.split("://", 1)[1].rstrip("/")}</link>'
-
-
+# ---- Projects (repository and live preview links live on the portfolio only) --
 section("PROYEK")
-for title, period, sub, points, repo, live in [
+for title, period, sub, points in [
     (
         "Website Review Dokumen TOR &amp; RAB Berbasis AI vLLM (Jeli)",
         "September 2026 - Sekarang",
@@ -202,8 +194,6 @@ for title, period, sub, points, repo, live in [
             "Platform web untuk me-review dokumen TOR dan RAB secara otomatis dengan AI, lengkap dengan alur pengajuan Satker dan verifikasi ROCAN",
             "Pipeline RAG dan pemeriksaan checklist berbasis aturan PMK, dengan bukti halaman dan kutipan pada setiap temuan",
         ],
-        "https://github.com/ridhodp/AITF-AI-Review-TOR-dan-RAB-Maganghub",
-        "https://jeli-reviu-tor-rab-demo.vercel.app",
     ),
     (
         "Sistem Informasi Buku Tamu Digital",
@@ -213,8 +203,6 @@ for title, period, sub, points, repo, live in [
             "Buku tamu digital berbasis CRUD untuk pencatatan, pengarsipan, dan pelaporan kunjungan dinas secara paperless",
             "Laporan kunjungan dengan filter waktu dan bidang, ekspor PDF, panel admin konten, serta login Admin dan User",
         ],
-        "https://github.com/ridhodp/BukutamudigitaldiskominfostaperKabKarimun",
-        "https://bukutamu-karimun-demo.vercel.app",
     ),
     (
         "AyatulQuran: Web App Baca Al-Qur'an dengan Asisten AI",
@@ -225,11 +213,9 @@ for title, period, sub, points, repo, live in [
             "Asisten AI berbasis Google Gemini yang menjawab dari terjemahan dan tafsir dengan rujukan ayat yang diverifikasi",
             "Dilengkapi Tahlil, kumpulan Doa, Jadwal Sholat, tema terang/gelap, dan tampilan ramah HP",
         ],
-        "https://github.com/ridhodp/AyatulQuran",
-        "https://ayatulquran.vercel.app",
     ),
 ]:
-    row(title, period, sub, joined(points), links=[f"GitHub: {link(repo)}", f"Live Preview: {link(live)}"])
+    row(title, period, sub, joined(points))
 
 # ---- Skills -------------------------------------------------------------------
 section("KEAHLIAN")
@@ -275,12 +261,12 @@ row("Metodologi Pelatihan - Awareness QHSE (Quality, Health, Safety, and Environ
 
 # ---- Achievements -------------------------------------------------------------
 section("PENCAPAIAN")
-row("Lulus Kuliah Tepat Waktu", "2026")
 row(
     "Sebagai Manager Esport Divisi Game PUBGM Pernah Berhasil Membawa Tim Esport UAD Menjuarai Turnament PMKC Pada "
     "Posisi Juara 3 (Pubg Mobile Kalijaga Championship)",
     "2024",
 )
+row("Lulus Kuliah Tepat Waktu", "2026")
 
 doc = SimpleDocTemplate(
     OUT, pagesize=letter,
