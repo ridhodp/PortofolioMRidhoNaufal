@@ -34,20 +34,32 @@ desc_s = ParagraphStyle("desc", fontName="Arial", fontSize=BODY, leading=12.6, a
 bullet_s = ParagraphStyle(
     "bullet", parent=desc_s, leftIndent=11 * mm, bulletIndent=7.5 * mm, bulletFontName="Arial", spaceAfter=1.5,
 )
+tech_s = ParagraphStyle("tech", fontName="Arial", fontSize=BODY, leading=12.6, leftIndent=8 * mm, spaceBefore=1, spaceAfter=2)
 skills_s = ParagraphStyle("skills", fontName="Arial", fontSize=BODY, leading=12.6, alignment=TA_JUSTIFY)
 
 W = letter[0] - 2 * 25 * mm - 12  # frame has 6pt padding on each side
 
 story = []
+# Section heading waiting for its first entry, so a heading never ends a page on its own.
+pending = []
 
 
 def section(title):
-    story.append(Spacer(1, 9))
-    story.append(Paragraph(title, section_s))
-    story.append(HRFlowable(width="100%", thickness=0.7, color="black", spaceBefore=2, spaceAfter=8))
+    pending[:] = [
+        Spacer(1, 9),
+        Paragraph(title, section_s),
+        HRFlowable(width="100%", thickness=0.7, color="black", spaceBefore=2, spaceAfter=8),
+    ]
 
 
-def row(left, right, sub=None, desc=None):
+def with_heading(flowables):
+    """Prefix the pending section heading (if any) to the first block of a section."""
+    head = pending[:]
+    pending.clear()
+    return head + flowables
+
+
+def row(left, right, sub=None, desc=None, tech=None):
     t = Table([[Paragraph(left, left_s), Paragraph(right, right_s)]], colWidths=[W * 0.70, W * 0.30])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
@@ -56,9 +68,11 @@ def row(left, right, sub=None, desc=None):
         ("TOPPADDING", (0, 0), (-1, -1), 0),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 0),
     ]))
-    head = [t]
+    head = with_heading([t])
     if sub:
         head.append(Paragraph(sub, sub_s))
+    if tech:
+        head.append(Paragraph(f"<b>Tech Stack:</b> {', '.join(tech)}", tech_s))
     if isinstance(desc, list):
         # One "-" line per duty; the heading stays with the first line, the rest may run onto the next page.
         bullets = [Paragraph(item, bullet_s, bulletText="-") for item in desc]
@@ -185,11 +199,12 @@ row(
 
 # ---- Projects (repository and live preview links live on the portfolio only) --
 section("PROYEK")
-for title, period, sub, points in [
+for title, period, sub, tech, points in [
     (
         "Website Review Dokumen TOR &amp; RAB Berbasis AI vLLM (Jeli)",
         "September 2026 - Sekarang",
-        "Biro Perencanaan Komdigi RI - React, TypeScript, FastAPI, PostgreSQL, Celery, Redis, Qdrant, vLLM, Docker",
+        "Biro Perencanaan Komdigi RI",
+        ["React", "TypeScript", "FastAPI", "PostgreSQL", "Celery", "Redis", "Qdrant", "vLLM", "Docker"],
         [
             "Platform web untuk me-review dokumen TOR dan RAB secara otomatis dengan AI, lengkap dengan alur pengajuan Satker dan verifikasi ROCAN",
             "Pipeline RAG dan pemeriksaan checklist berbasis aturan PMK, dengan bukti halaman dan kutipan pada setiap temuan",
@@ -198,7 +213,8 @@ for title, period, sub, points in [
     (
         "Sistem Informasi Buku Tamu Digital",
         "Agustus 2025 - November 2025",
-        "Diskominfostaper Kabupaten Karimun - PHP, MySQL, Bootstrap, DataTables, Dompdf",
+        "Diskominfostaper Kabupaten Karimun",
+        ["PHP", "MySQL", "Bootstrap", "DataTables", "Dompdf"],
         [
             "Buku tamu digital berbasis CRUD untuk pencatatan, pengarsipan, dan pelaporan kunjungan dinas secara paperless",
             "Laporan kunjungan dengan filter waktu dan bidang, ekspor PDF, panel admin konten, serta login Admin dan User",
@@ -207,7 +223,8 @@ for title, period, sub, points in [
     (
         "AyatulQuran: Web App Baca Al-Qur'an dengan Asisten AI",
         "Desember 2026",
-        "Proyek Pribadi - React, TypeScript, Vite, Tailwind CSS, Google Gemini, TanStack Query, Zustand, Vitest, Vercel",
+        "Proyek Pribadi",
+        ["React", "TypeScript", "Vite", "Tailwind CSS", "Google Gemini", "TanStack Query", "Zustand", "Vitest", "Vercel"],
         [
             "Web app baca Al-Qur'an dengan teks Arab, transliterasi, terjemahan Kemenag, dan murottal imam Masjidil Haram per ayat",
             "Asisten AI berbasis Google Gemini yang menjawab dari terjemahan dan tafsir dengan rujukan ayat yang diverifikasi",
@@ -215,7 +232,7 @@ for title, period, sub, points in [
         ],
     ),
 ]:
-    row(title, period, sub, joined(points))
+    row(title, period, sub, joined(points), tech=tech)
 
 # ---- Skills -------------------------------------------------------------------
 section("KEAHLIAN")
@@ -238,7 +255,7 @@ skills = [
      "Problem Solving, Analytical Thinking, Communication, Adaptability, Team Leadership, Policy Technical Review"),
 ]
 for label, items in skills:
-    story.append(Paragraph(f"<b>{label}:</b> {items}.", skills_s))
+    story.append(KeepTogether(with_heading([Paragraph(f"<b>{label}:</b> {items}.", skills_s)])))
     story.append(Spacer(1, 3))
 
 # ---- Certifications -----------------------------------------------------------
