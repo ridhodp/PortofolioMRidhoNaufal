@@ -171,6 +171,25 @@ export const projects: Project[] = [
     imageUrl: "/projects/guest-book/dashboard.webp",
   },
   {
+    id: "ayatul-quran",
+    title: "AyatulQuran: Web App Baca Al-Qur'an dengan Asisten AI",
+    category: "AI & Web Application",
+    organization: "Proyek Pribadi",
+    tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Google Gemini", "TanStack Query", "Zustand", "Vitest", "Vercel"],
+    description:
+      "Web app untuk membaca Al-Qur'an dengan teks Arab, transliterasi, dan terjemahan Kemenag, murottal imam Masjidil Haram, serta Asisten AI berbasis Google Gemini yang menjawab pertanyaan dari terjemahan dan tafsir dengan rujukan ayat yang diverifikasi. Tanpa login, tanpa iklan, dan tanpa tracker.",
+    features: [
+      "Pencarian Surah Toleran Ejaan & Lompat Langsung ke Ayat",
+      "Murottal per Ayat dengan Sorotan Ayat & Kontrol Lock Screen",
+      "Asisten AI dengan Rujukan Ayat Terverifikasi & Tanya Lewat Suara",
+      "Tahlil, Kumpulan Doa & Jadwal Sholat",
+      "Tema Terang/Gelap, Ramah HP & Bisa Dipakai Penuh dengan Keyboard",
+    ],
+    repositoryUrl: "https://github.com/ridhodp/AyatulQuran",
+    liveDemoUrl: "https://ayatulquran.vercel.app",
+    imageUrl: "/projects/ayatul-quran/home.webp",
+  },
+  {
     id: "web-pentest-research",
     title: "Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES",
     category: "Cyber Security & Research",
