@@ -164,6 +164,15 @@ export const projects: Project[] = [
     ],
     repositoryUrl: "#",
     liveDemoUrl: "#",
+    // Taken from a local run with dummy data, not real visitor records.
+    screenshots: [
+      { src: "/projects/guest-book/dashboard.webp", caption: "Dashboard setelah login" },
+      { src: "/projects/guest-book/data-tamu.webp", caption: "Data Tamu & Instansi (CRUD)" },
+      { src: "/projects/guest-book/tambah-tamu.webp", caption: "Form tambah tamu" },
+      { src: "/projects/guest-book/laporan.webp", caption: "Laporan bulanan dengan filter bidang & cetak PDF" },
+      { src: "/projects/guest-book/data-user.webp", caption: "Kelola akun pengguna" },
+      { src: "/projects/guest-book/admin-website.webp", caption: "Panel admin untuk mengubah isi website" },
+    ],
     imageUrl: "/projects/guest-book.svg",
   },
   {

@@ -30,6 +30,38 @@ export default function Projects() {
               ))}
             </ul>
 
+            {project.screenshots && (
+              <div className="mt-6">
+                <p className="eyebrow">Tampilan setelah login</p>
+                <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {project.screenshots.map((shot) => (
+                    <figure key={shot.src}>
+                      <a
+                        href={shot.src}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block overflow-hidden rounded-lg border bg-background transition-colors hover:border-accent/40"
+                      >
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={shot.src}
+                          alt={`${project.title}: ${shot.caption}`}
+                          width={1440}
+                          height={900}
+                          loading="lazy"
+                          decoding="async"
+                          className="aspect-[16/10] w-full object-cover object-top"
+                        />
+                      </a>
+                      <figcaption className="mt-2 text-xs text-text-muted sm:text-sm">
+                        {shot.caption}
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {project.liveDemoUrl && project.liveDemoUrl !== "#" && (
               <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
                 <a

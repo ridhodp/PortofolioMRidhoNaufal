@@ -39,6 +39,8 @@ export interface Project {
   liveDemoUrl: string;
   /** Short note shown next to the live preview button, e.g. that a login is needed. */
   liveDemoNote?: string;
+  /** Screenshots of the app, shown as a gallery under the features. */
+  screenshots?: { src: string; caption: string }[];
   imageUrl: string;
 }
 
