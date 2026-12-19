@@ -147,10 +147,6 @@ export const projects: Project[] = [
     repositoryUrl: "#",
     liveDemoUrl: "http://187.124.141.143:8081",
     liveDemoNote: "Masuk dengan akun yang diberikan admin.",
-    screenshots: [
-      { src: "/projects/tor-rab/landing.webp", caption: "Halaman depan Jeli" },
-      { src: "/projects/tor-rab/login.webp", caption: "Halaman masuk" },
-    ],
     imageUrl: "/projects/tor-rab/landing.webp",
   },
   {
