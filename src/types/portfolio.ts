@@ -35,6 +35,8 @@ export interface Project {
   organization: string;
   description: string;
   features: string[];
+  /** Tech stack shown as tags on the card. */
+  tech: string[];
   repositoryUrl: string;
   liveDemoUrl: string;
   /** Short note shown next to the live preview button, e.g. that a login is needed. */

@@ -126,6 +126,7 @@ export const projects: Project[] = [
     title: "Website Review Dokumen TOR & RAB Berbasis AI vLLM",
     category: "AI & Web Application",
     organization: "Biro Perencanaan Kementerian Komunikasi dan Digital RI",
+    tech: ["React", "TypeScript", "FastAPI", "PostgreSQL", "vLLM", "Qdrant", "Celery", "Redis", "Docker Compose"],
     description:
       "Platform web cerdas berbasis Artificial Intelligence (AI) dengan vLLM yang dirancang untuk mempercepat dan memvalidasi proses telaah dokumen Term of Reference (TOR) serta Rencana Anggaran Biaya (RAB) perencanaan proyek kementerian secara otomatis dan akurat. Hasil review sama dengan reviewer manusia pada 87,7% butir checklist, menemukan 85,7% temuan manual, dengan rata-rata ±31 detik per pengajuan.",
     features: [
@@ -146,13 +147,18 @@ export const projects: Project[] = [
     repositoryUrl: "#",
     liveDemoUrl: "http://187.124.141.143:8081",
     liveDemoNote: "Masuk dengan akun yang diberikan admin.",
-    imageUrl: "/projects/tor-rab-ai.svg",
+    screenshots: [
+      { src: "/projects/tor-rab/landing.webp", caption: "Halaman depan Jeli" },
+      { src: "/projects/tor-rab/login.webp", caption: "Halaman masuk" },
+    ],
+    imageUrl: "/projects/tor-rab/landing.webp",
   },
   {
     id: "digital-guest-book",
     title: "Sistem Informasi Buku Tamu Digital",
     category: "Web Application",
     organization: "Diskominfostaper Kabupaten Karimun",
+    tech: ["PHP", "MySQL", "Bootstrap", "DataTables", "Dompdf"],
     description:
       "Sistem informasi buku tamu digital berbasis web yang diterapkan di Dinas Komunikasi, Informatika, Statistik dan Persandian Kab. Karimun untuk mempermudah pencatatan, pengarsipan, penyaringan, dan pelaporan kunjungan dinas secara paperless.",
     features: [
@@ -162,7 +168,7 @@ export const projects: Project[] = [
       "Panel Admin untuk Mengubah Isi Website Tanpa Kode",
       "Login Dua Tingkat Pengguna (Admin & User)",
     ],
-    repositoryUrl: "#",
+    repositoryUrl: "https://github.com/ridhodp/BukutamudigitaldiskominfostaperKabKarimun",
     liveDemoUrl: "#",
     // Taken from a local run with dummy data, not real visitor records.
     screenshots: [
@@ -173,13 +179,14 @@ export const projects: Project[] = [
       { src: "/projects/guest-book/data-user.webp", caption: "Kelola akun pengguna" },
       { src: "/projects/guest-book/admin-website.webp", caption: "Panel admin untuk mengubah isi website" },
     ],
-    imageUrl: "/projects/guest-book.svg",
+    imageUrl: "/projects/guest-book/dashboard.webp",
   },
   {
     id: "web-pentest-research",
     title: "Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES",
     category: "Cyber Security & Research",
     organization: "Tugas Akhir S1 Teknik Informatika UAD",
+    tech: ["PTES", "OWASP", "Penetration Testing", "Vulnerability Assessment"],
     description:
       "Pengujian dan analisis penetrasi mendalam pada aplikasi web institusi untuk mendeteksi celah kerentanan keamanan informasi, menguji ketahanan server terhadap exploit, serta merumuskan rekomendasi penanganan sesuai standar OWASP.",
     features: [
