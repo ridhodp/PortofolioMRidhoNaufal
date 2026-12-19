@@ -33,7 +33,7 @@ export const personalInfo: PersonalInfo = {
   githubUrl: "https://github.com/ridhodp",
   linkedinUrl: "https://www.linkedin.com/in/m-ridho-naufal-dwinanda-pakpahan-9296662a2/",
   profileImage: "/profile-wisuda.jpg",
-  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261219d",
+  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261219e",
 };
 
 export const navItems: NavItem[] = [
@@ -193,7 +193,7 @@ export const projects: Project[] = [
     id: "web-pentest-research",
     title: "Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES",
     category: "Cyber Security & Research",
-    organization: "Tugas Akhir S1 Teknik Informatika UAD",
+    organization: "Tugas Akhir S1 Teknik Informatika",
     tech: ["PTES", "OWASP", "Penetration Testing", "Vulnerability Assessment"],
     description:
       "Pengujian dan analisis penetrasi mendalam pada aplikasi web institusi untuk mendeteksi celah kerentanan keamanan informasi, menguji ketahanan server terhadap exploit, serta merumuskan rekomendasi penanganan sesuai standar OWASP.",
