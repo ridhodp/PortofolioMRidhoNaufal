@@ -172,15 +172,6 @@ export const projects: Project[] = [
     // Static snapshot of the app with dummy data, built by deploy/build_static_demo.py in the app repo.
     liveDemoUrl: "https://bukutamu-karimun-demo.vercel.app/login.html",
     liveDemoNote: "Demo dengan data contoh; akun admin / demo123 sudah terisi otomatis.",
-    // Taken from a local run with dummy data, not real visitor records.
-    screenshots: [
-      { src: "/projects/guest-book/dashboard.webp", caption: "Dashboard setelah login" },
-      { src: "/projects/guest-book/data-tamu.webp", caption: "Data Tamu & Instansi (CRUD)" },
-      { src: "/projects/guest-book/tambah-tamu.webp", caption: "Form tambah tamu" },
-      { src: "/projects/guest-book/laporan.webp", caption: "Laporan bulanan dengan filter bidang & cetak PDF" },
-      { src: "/projects/guest-book/data-user.webp", caption: "Kelola akun pengguna" },
-      { src: "/projects/guest-book/admin-website.webp", caption: "Panel admin untuk mengubah isi website" },
-    ],
     imageUrl: "/projects/guest-book/dashboard.webp",
   },
   {
