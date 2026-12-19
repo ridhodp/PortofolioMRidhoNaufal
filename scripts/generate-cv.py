@@ -228,7 +228,7 @@ for title, period, sub, tech, points in [
         [
             "Web app baca Al-Qur'an dengan teks Arab, transliterasi, terjemahan Kemenag, dan murottal imam Masjidil Haram per ayat",
             "Asisten AI berbasis Google Gemini yang menjawab dari terjemahan dan tafsir dengan rujukan ayat yang diverifikasi",
-            "Dilengkapi Tahlil, kumpulan Doa, Jadwal Sholat, tema terang/gelap, dan tampilan ramah HP",
+            "Dilengkapi Tahlil, kumpulan Doa, Jadwal Sholat, tema terang/gelap, dan tampilan responsif di semua device",
         ],
     ),
 ]:

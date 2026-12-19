@@ -33,7 +33,7 @@ export const personalInfo: PersonalInfo = {
   githubUrl: "https://github.com/ridhodp",
   linkedinUrl: "https://www.linkedin.com/in/m-ridho-naufal-dwinanda-pakpahan-9296662a2/",
   profileImage: "/profile-wisuda.jpg",
-  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261219c",
+  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261219d",
 };
 
 export const navItems: NavItem[] = [
@@ -183,7 +183,7 @@ export const projects: Project[] = [
       "Murottal per Ayat dengan Sorotan Ayat & Kontrol Lock Screen",
       "Asisten AI dengan Rujukan Ayat Terverifikasi & Tanya Lewat Suara",
       "Tahlil, Kumpulan Doa & Jadwal Sholat",
-      "Tema Terang/Gelap, Ramah HP & Bisa Dipakai Penuh dengan Keyboard",
+      "Tema Terang/Gelap, Responsif di Semua Device & Bisa Dipakai Penuh dengan Keyboard",
     ],
     repositoryUrl: "https://github.com/ridhodp/AyatulQuran",
     liveDemoUrl: "https://ayatulquran.vercel.app",
