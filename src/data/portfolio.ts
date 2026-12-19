@@ -169,7 +169,9 @@ export const projects: Project[] = [
       "Login Dua Tingkat Pengguna (Admin & User)",
     ],
     repositoryUrl: "https://github.com/ridhodp/BukutamudigitaldiskominfostaperKabKarimun",
-    liveDemoUrl: "#",
+    // Static snapshot of the app with dummy data, built by deploy/build_static_demo.py in the app repo.
+    liveDemoUrl: "https://bukutamu-karimun-demo.vercel.app/login.html",
+    liveDemoNote: "Demo dengan data contoh; akun admin / demo123 sudah terisi otomatis.",
     // Taken from a local run with dummy data, not real visitor records.
     screenshots: [
       { src: "/projects/guest-book/dashboard.webp", caption: "Dashboard setelah login" },
