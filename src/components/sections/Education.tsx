@@ -1,12 +1,15 @@
-import { education } from "@/data/portfolio";
+import type { Lang } from "@/lib/i18n";
+import { getContent } from "@/data/content";
 import Section from "@/components/ui/Section";
 
-export default function Education() {
+export default function Education({ lang }: { lang: Lang }) {
+  const { t, education } = getContent(lang);
+
   return (
     <Section
       id="education"
-      title="Pendidikan"
-      subtitle="Latar belakang akademik dan pencapaian."
+      title={t.education.title}
+      subtitle={t.education.subtitle}
     >
       <ol className="divide-y">
         {education.map((edu) => (
@@ -39,7 +42,7 @@ export default function Education() {
 
               {edu.gpa && (
                 <p className="mt-3 font-mono text-sm text-text-secondary">
-                  {edu.gpaScale === "4.00" ? "IPK" : "Nilai"} {edu.gpa} / {edu.gpaScale}
+                  {edu.gpaScale === "4.00" ? t.education.gpa : t.education.score} {edu.gpa} / {edu.gpaScale}
                 </p>
               )}
 

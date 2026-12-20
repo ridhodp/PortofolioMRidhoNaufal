@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import type { Project } from "@/types/portfolio";
+import type { UiText } from "@/data/ui";
 import { ExternalLinkIcon, GithubIcon, XIcon } from "@/components/ui/icons";
 
 const VISIBLE_TAGS = 4;
@@ -26,7 +27,7 @@ function ArrowUpRightIcon({ className }: { className?: string }) {
   );
 }
 
-export default function ProjectCard({ project }: { project: Project }) {
+export default function ProjectCard({ project, t }: { project: Project; t: UiText["projects"] }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const extraTags = project.tech.length - VISIBLE_TAGS;
   const showRepo = hasLink(project.repositoryUrl);
@@ -74,7 +75,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           className="absolute left-1/2 top-[42%] inline-flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 whitespace-nowrap rounded-xl border bg-background/90 px-4 py-2.5 text-sm font-semibold text-text-primary shadow-card backdrop-blur transition-colors hover:border-accent hover:text-accent"
         >
           <EyeIcon className="h-4 w-4 text-accent" />
-          Lihat Detail
+          {t.viewDetail}
           <span className="sr-only"> {project.title}</span>
         </button>
       </div>
@@ -91,14 +92,14 @@ export default function ProjectCard({ project }: { project: Project }) {
           {project.description}
         </p>
 
-        <ul className="mt-4 flex flex-wrap gap-2" aria-label="Teknologi">
+        <ul className="mt-4 flex flex-wrap gap-2" aria-label={t.tech}>
           {project.tech.slice(0, VISIBLE_TAGS).map((t) => (
             <li key={t} className="rounded-md border bg-background px-2.5 py-1 font-mono text-xs text-text-secondary">
               {t}
             </li>
           ))}
           {extraTags > 0 && (
-            <li className="rounded-md bg-background px-2.5 py-1 font-mono text-xs text-text-muted" aria-label={`${extraTags} teknologi lainnya`}>
+            <li className="rounded-md bg-background px-2.5 py-1 font-mono text-xs text-text-muted" aria-label={`${extraTags} ${t.moreTech}`}>
               +{extraTags}
             </li>
           )}
@@ -112,9 +113,9 @@ export default function ProjectCard({ project }: { project: Project }) {
           onClick={handleOpen}
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline hover:underline-offset-4"
         >
-          Selengkapnya
+          {t.more}
           <ArrowUpRightIcon className="h-4 w-4" />
-          <span className="sr-only"> tentang {project.title}</span>
+          <span className="sr-only"> {t.moreAbout} {project.title}</span>
         </button>
         <div className="flex items-center gap-2">
           {showRepo && (
@@ -122,8 +123,8 @@ export default function ProjectCard({ project }: { project: Project }) {
               href={project.repositoryUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Repository GitHub ${project.title}`}
-              title="Repository GitHub"
+              aria-label={`${t.repository} ${project.title}`}
+              title={t.repository}
               className="rounded-lg border bg-background p-2.5 text-text-secondary transition-colors hover:border-accent hover:text-accent"
             >
               <GithubIcon className="h-4 w-4" />
@@ -134,7 +135,7 @@ export default function ProjectCard({ project }: { project: Project }) {
               href={project.liveDemoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Live preview ${project.title} (membuka tab baru)`}
+              aria-label={`Live preview ${project.title} ${t.newTab}`}
               title="Live Preview"
               className="rounded-lg border border-accent/50 bg-accent/10 p-2.5 text-accent transition-colors hover:bg-accent hover:text-accent-contrast"
             >
@@ -168,7 +169,7 @@ export default function ProjectCard({ project }: { project: Project }) {
             <button
               type="button"
               onClick={closeDetail}
-              aria-label="Tutup detail proyek"
+              aria-label={t.closeDetail}
               className="shrink-0 rounded-lg border p-2 text-text-secondary transition-colors hover:border-accent hover:text-accent"
             >
               <XIcon className="h-5 w-5" />
@@ -179,7 +180,7 @@ export default function ProjectCard({ project }: { project: Project }) {
             {project.description}
           </p>
 
-          <ul className="mt-5 flex flex-wrap gap-2" aria-label="Teknologi">
+          <ul className="mt-5 flex flex-wrap gap-2" aria-label={t.tech}>
             {project.tech.map((t) => (
               <li key={t} className="rounded-md border bg-background px-2.5 py-1 font-mono text-xs text-text-secondary">
                 {t}
@@ -187,7 +188,7 @@ export default function ProjectCard({ project }: { project: Project }) {
             ))}
           </ul>
 
-          <h4 className="eyebrow mt-7">Fitur</h4>
+          <h4 className="eyebrow mt-7">{t.features}</h4>
           <ul className="mt-3 grid list-disc gap-x-8 gap-y-1.5 pl-5 text-sm text-text-secondary marker:text-text-muted sm:grid-cols-2">
             {project.features.map((feature) => (
               <li key={feature}>{feature}</li>
@@ -196,7 +197,7 @@ export default function ProjectCard({ project }: { project: Project }) {
 
           {project.screenshots && (
             <>
-              <h4 className="eyebrow mt-7">Tampilan Aplikasi</h4>
+              <h4 className="eyebrow mt-7">{t.screenshots}</h4>
               <div className="mt-3 grid gap-4 sm:grid-cols-2">
                 {project.screenshots.map((shot) => (
                   <figure key={shot.src}>

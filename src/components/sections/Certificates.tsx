@@ -1,14 +1,16 @@
-import { certificates } from "@/data/portfolio";
+import type { Lang } from "@/lib/i18n";
+import { getContent } from "@/data/content";
 import Section from "@/components/ui/Section";
 
-const certifications = certificates.filter((c) => c.type === "certification");
+export default function Certificates({ lang }: { lang: Lang }) {
+  const { t, certificates } = getContent(lang);
+  const certifications = certificates.filter((c) => c.type === "certification");
 
-export default function Certificates() {
   return (
     <Section
       id="certificates"
-      title="Sertifikasi & Pelatihan"
-      subtitle="Sertifikasi kompetensi dan pelatihan profesional dari lembaga dan institusi resmi."
+      title={t.certificates.title}
+      subtitle={t.certificates.subtitle}
       wide
     >
       <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -25,7 +27,7 @@ export default function Certificates() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={cert.url.replace(/\.pdf$/, ".jpg")}
-                  alt={`Sertifikat ${cert.title}`}
+                  alt={`${t.certificates.alt} ${cert.title}`}
                   loading="lazy"
                   decoding="async"
                   className="max-h-full max-w-full object-contain"

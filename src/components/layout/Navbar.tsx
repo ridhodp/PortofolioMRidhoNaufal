@@ -3,10 +3,19 @@
 import { useState, useEffect } from "react";
 import { MenuIcon, XIcon } from "@/components/ui/icons";
 import DarkModeToggle from "@/components/ui/DarkModeToggle";
-import { navItems } from "@/data/portfolio";
+import LanguageToggle from "@/components/ui/LanguageToggle";
+import type { UiText } from "@/data/ui";
+import type { NavItem } from "@/types/portfolio";
+import type { Lang } from "@/lib/i18n";
 import { cn, scrollToSection } from "@/lib/utils";
 
-export default function Navbar() {
+interface NavbarProps {
+  lang: Lang;
+  navItems: NavItem[];
+  t: UiText["nav"];
+}
+
+export default function Navbar({ lang, navItems, t }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
   const [scrolled, setScrolled] = useState(false);
@@ -27,9 +36,15 @@ export default function Navbar() {
       }
     };
 
+    handleScroll();
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [navItems]);
+
+  // Both languages share the root layout, whose <html> is rendered as Indonesian.
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
 
   useEffect(() => {
     if (isOpen) {
@@ -61,7 +76,7 @@ export default function Navbar() {
           <button
             onClick={() => handleNavClick("#home")}
             className="whitespace-nowrap rounded font-mono text-sm font-semibold text-text-primary"
-            aria-label="Go to home"
+            aria-label={t.goHome}
           >
             &lt;Mr IT Boy&apos;S/&gt;
           </button>
@@ -85,11 +100,12 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center gap-1">
-            <DarkModeToggle />
+            <LanguageToggle lang={lang} label={t.switchLanguage} activeSection={activeSection} />
+            <DarkModeToggle lightLabel={t.lightMode} darkLabel={t.darkMode} />
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="rounded-md p-2 text-text-secondary transition-colors hover:text-text-primary xl:hidden"
-              aria-label={isOpen ? "Close menu" : "Open menu"}
+              aria-label={isOpen ? t.closeMenu : t.openMenu}
               aria-expanded={isOpen}
               aria-controls="mobile-menu"
             >

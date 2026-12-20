@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 
-export default function DarkModeToggle() {
+export default function DarkModeToggle({ lightLabel, darkLabel }: { lightLabel: string; darkLabel: string }) {
   const [isDark, setIsDark] = useState(true);
 
   // The theme class is already set before paint by the script in layout.tsx.
@@ -21,7 +21,7 @@ export default function DarkModeToggle() {
     <button
       onClick={toggleTheme}
       className="rounded-md p-2 text-text-secondary transition-colors hover:text-text-primary"
-      aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+      aria-label={isDark ? lightLabel : darkLabel}
     >
       {isDark ? (
         <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

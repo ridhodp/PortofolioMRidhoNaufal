@@ -1,8 +1,11 @@
 import { DownloadIcon } from "@/components/ui/icons";
-import { personalInfo } from "@/data/portfolio";
+import type { Lang } from "@/lib/i18n";
+import { getContent } from "@/data/content";
 
 
-export default function Hero() {
+export default function Hero({ lang }: { lang: Lang }) {
+  const { t, personalInfo } = getContent(lang);
+
   return (
     <section id="home" className="pb-16 pt-28 sm:pt-32 lg:flex lg:min-h-[100svh] lg:items-center lg:py-28">
       <div className="section-container">
@@ -29,14 +32,14 @@ export default function Hero() {
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start">
               <a href="#projects" className="btn-primary">
-                Lihat Proyek
+                {t.hero.projects}
               </a>
               <a href="#experience" className="btn-secondary">
-                Pengalaman Kerja
+                {t.hero.experience}
               </a>
               <a href={personalInfo.cvUrl} download className="btn-secondary">
                 <DownloadIcon className="h-4 w-4" />
-                Download CV
+                {t.hero.cv}
               </a>
             </div>
           </div>

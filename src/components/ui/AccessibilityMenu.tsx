@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import type { UiText } from "@/data/ui";
 import { cn } from "@/lib/utils";
 
 type Settings = {
@@ -33,13 +34,7 @@ const CLASS_MAP: Record<Exclude<keyof Settings, "fontScale">, string> = {
   noMotion: "a11y-motion",
 };
 
-const TOGGLES: { key: keyof typeof CLASS_MAP; label: string; hint: string }[] = [
-  { key: "contrast", label: "Kontras tinggi", hint: "Warna hitam-putih yang tegas" },
-  { key: "links", label: "Garis bawah tautan", hint: "Tandai semua tautan" },
-  { key: "spacing", label: "Spasi teks lega", hint: "Jarak huruf & baris lebih lebar" },
-  { key: "readableFont", label: "Huruf mudah dibaca", hint: "Ramah disleksia" },
-  { key: "noMotion", label: "Hentikan animasi", hint: "Kurangi gerakan di layar" },
-];
+const TOGGLES = Object.keys(CLASS_MAP) as (keyof typeof CLASS_MAP)[];
 
 function applySettings(s: Settings) {
   const root = document.documentElement;
@@ -65,7 +60,7 @@ function splitIntoChunks(text: string): string[] {
     }, []);
 }
 
-export default function AccessibilityMenu() {
+export default function AccessibilityMenu({ t }: { t: UiText["a11y"] }) {
   const [open, setOpen] = useState(false);
   const [settings, setSettings] = useState<Settings>(DEFAULTS);
   const [speaking, setSpeaking] = useState(false);
@@ -129,10 +124,10 @@ export default function AccessibilityMenu() {
     const chunks = splitIntoChunks(text);
     if (!chunks.length) return;
     const voice =
-      synth.getVoices().find((v) => v.lang.toLowerCase().startsWith("id")) ?? null;
+      synth.getVoices().find((v) => v.lang.toLowerCase().startsWith(t.speechLang.slice(0, 2))) ?? null;
     chunks.forEach((chunk, i) => {
       const u = new SpeechSynthesisUtterance(chunk);
-      u.lang = "id-ID";
+      u.lang = t.speechLang;
       u.voice = voice;
       u.rate = 0.95;
       if (i === chunks.length - 1) u.onend = () => setSpeaking(false);
@@ -172,8 +167,8 @@ export default function AccessibilityMenu() {
         onClick={() => (open ? close() : setOpen(true))}
         aria-expanded={open}
         aria-controls="a11y-panel"
-        aria-label="Menu aksesibilitas"
-        title="Menu aksesibilitas"
+        aria-label={t.menu}
+        title={t.menu}
         className={cn(
           "fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] left-5 z-40 rounded-full border p-3 transition-colors",
           open || isModified
@@ -199,11 +194,11 @@ export default function AccessibilityMenu() {
         >
           <div className="flex items-center justify-between gap-2">
             <h2 id="a11y-title" className="text-base font-semibold text-text-primary">
-              Aksesibilitas
+              {t.title}
             </h2>
             <button
               onClick={close}
-              aria-label="Tutup menu aksesibilitas"
+              aria-label={t.close}
               className="rounded p-1 text-text-secondary hover:text-text-primary"
             >
               <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
@@ -214,12 +209,12 @@ export default function AccessibilityMenu() {
           </div>
 
           <fieldset className="mt-4">
-            <legend className="eyebrow">Ukuran teks</legend>
+            <legend className="eyebrow">{t.textSize}</legend>
             <div className="mt-2 flex items-center gap-2">
               <button
                 onClick={() => changeFont(-1)}
                 disabled={fontIndex <= 0}
-                aria-label="Perkecil teks"
+                aria-label={t.smaller}
                 className="btn-secondary flex-1 px-2 disabled:opacity-40"
               >
                 A−
@@ -230,7 +225,7 @@ export default function AccessibilityMenu() {
               <button
                 onClick={() => changeFont(1)}
                 disabled={fontIndex === FONT_STEPS.length - 1}
-                aria-label="Perbesar teks"
+                aria-label={t.larger}
                 className="btn-secondary flex-1 px-2 disabled:opacity-40"
               >
                 A+
@@ -239,9 +234,9 @@ export default function AccessibilityMenu() {
           </fieldset>
 
           <fieldset className="mt-4">
-            <legend className="eyebrow">Tampilan</legend>
+            <legend className="eyebrow">{t.display}</legend>
             <div className="mt-2 grid gap-2">
-              {TOGGLES.map(({ key, label, hint }) => (
+              {TOGGLES.map((key) => (
                 <button
                   key={key}
                   onClick={() => update({ ...settings, [key]: !settings[key] })}
@@ -254,8 +249,8 @@ export default function AccessibilityMenu() {
                   )}
                 >
                   <span>
-                    <span className="block text-sm font-medium text-text-primary">{label}</span>
-                    <span className="block text-xs text-text-muted">{hint}</span>
+                    <span className="block text-sm font-medium text-text-primary">{t.toggles[key].label}</span>
+                    <span className="block text-xs text-text-muted">{t.toggles[key].hint}</span>
                   </span>
                   <span
                     aria-hidden="true"
@@ -273,18 +268,18 @@ export default function AccessibilityMenu() {
 
           {ttsSupported && (
             <fieldset className="mt-4">
-              <legend className="eyebrow">Pembaca suara</legend>
+              <legend className="eyebrow">{t.reader}</legend>
               <p className="mt-1 text-xs text-text-muted">
-                Bacakan seluruh halaman, atau blok teks terlebih dahulu untuk membacakan bagian tertentu.
+                {t.readerHint}
               </p>
               <div className="mt-2 flex gap-2">
                 {speaking ? (
                   <button onClick={stopSpeaking} className="btn-primary flex-1">
-                    Hentikan suara
+                    {t.stop}
                   </button>
                 ) : (
                   <button onClick={readSelectionOrPage} className="btn-secondary flex-1">
-                    Bacakan teks
+                    {t.read}
                   </button>
                 )}
               </div>
@@ -299,7 +294,7 @@ export default function AccessibilityMenu() {
             disabled={!isModified}
             className="btn-secondary mt-4 w-full disabled:opacity-40"
           >
-            Atur ulang semua
+            {t.reset}
           </button>
         </div>
       )}

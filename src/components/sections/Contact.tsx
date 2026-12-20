@@ -1,13 +1,16 @@
 import { MailIcon, PhoneIcon } from "@/components/ui/icons";
-import { personalInfo } from "@/data/portfolio";
+import type { Lang } from "@/lib/i18n";
+import { getContent } from "@/data/content";
 import Section from "@/components/ui/Section";
 import InfoList from "@/components/ui/InfoList";
 
-export default function Contact() {
+export default function Contact({ lang }: { lang: Lang }) {
+  const { t, personalInfo } = getContent(lang);
+
   const contactItems = [
     { label: "Email", value: personalInfo.email, href: `mailto:${personalInfo.email}` },
     {
-      label: "Alamat",
+      label: t.contact.address,
       value: (
         <>
           {personalInfo.address}
@@ -22,11 +25,11 @@ export default function Contact() {
   return (
     <Section
       id="contact"
-      title="Kontak"
-      subtitle="Tertarik berdiskusi mengenai web development, cyber security, data, dan AI, atau peluang kerja sama?"
+      title={t.contact.title}
+      subtitle={t.contact.subtitle}
     >
       <p className="mx-auto max-w-2xl text-balance text-center text-xl font-medium leading-snug tracking-tight text-text-primary sm:text-2xl">
-        Saya terbuka untuk peluang profesional baru, kolaborasi proyek teknologi, konsultasi sistem, maupun bertukar wawasan seputar IT, keamanan siber, data, dan kecerdasan buatan (AI).
+        {t.contact.intro}
       </p>
 
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
@@ -38,12 +41,12 @@ export default function Contact() {
             className="btn-primary"
           >
             <PhoneIcon className="h-4 w-4" />
-            Chat WhatsApp
+            {t.contact.whatsapp}
           </a>
         )}
         <a href={`mailto:${personalInfo.email}`} className="btn-secondary">
           <MailIcon className="h-4 w-4" />
-          Kirim Email
+          {t.contact.sendEmail}
         </a>
       </div>
 

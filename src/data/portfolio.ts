@@ -1,3 +1,4 @@
+// Indonesian content. When text changes here, update its English version in portfolio.en.ts too.
 import type {
   PersonalInfo,
   Experience,

@@ -26,6 +26,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portofoliomridhonaufal.vercel.app"),
   title: "M. Ridho Naufal Dwinanda Pakpahan | Web Developer & Cyber Security",
   description:
     "Personal portfolio of M. Ridho Naufal Dwinanda Pakpahan - Informatics Engineering graduate specializing in web development, cybersecurity, penetration testing, and cloud computing.",
@@ -80,12 +81,6 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className={`${inter.variable} ${mono.variable} font-sans`}>
-        <a
-          href="#home"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-accent-contrast"
-        >
-          Lewati ke konten utama
-        </a>
         <main className="min-h-screen">{children}</main>
       </body>
     </html>

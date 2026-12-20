@@ -1,12 +1,15 @@
-import { achievements } from "@/data/portfolio";
+import type { Lang } from "@/lib/i18n";
+import { getContent } from "@/data/content";
 import Section from "@/components/ui/Section";
 
-export default function Achievement() {
+export default function Achievement({ lang }: { lang: Lang }) {
+  const { t, achievements } = getContent(lang);
+
   return (
     <Section
       id="achievement"
-      title="Prestasi"
-      subtitle="Pencapaian dan apresiasi sebagai Manager Esport PUBG Mobile Universitas Ahmad Dahlan."
+      title={t.achievement.title}
+      subtitle={t.achievement.subtitle}
     >
       <div className="space-y-6">
         {achievements.map((achievement) => (

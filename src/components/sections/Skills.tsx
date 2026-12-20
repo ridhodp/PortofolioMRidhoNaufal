@@ -1,12 +1,15 @@
-import { skillCategories } from "@/data/portfolio";
+import type { Lang } from "@/lib/i18n";
+import { getContent } from "@/data/content";
 import Section from "@/components/ui/Section";
 
-export default function Skills() {
+export default function Skills({ lang }: { lang: Lang }) {
+  const { t, skillCategories } = getContent(lang);
+
   return (
     <Section
       id="skills"
-      title="Keahlian"
-      subtitle="Kompetensi teknis yang dikembangkan melalui pengalaman kerja di instansi, riset, dan akademik."
+      title={t.skills.title}
+      subtitle={t.skills.subtitle}
     >
       <dl className="divide-y border-y">
         {skillCategories.map((category) => (

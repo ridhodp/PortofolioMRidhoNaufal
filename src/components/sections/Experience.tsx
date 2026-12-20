@@ -1,19 +1,15 @@
-import { experiences } from "@/data/portfolio";
+import type { Lang } from "@/lib/i18n";
+import { getContent } from "@/data/content";
 import Section from "@/components/ui/Section";
 
-const typeLabels = {
-  work: "MagangHub",
-  internship: "Magang",
-  organization: "Komunitas/Organisasi",
-  academic: "Asisten Lab",
-};
+export default function Experience({ lang }: { lang: Lang }) {
+  const { t, experiences } = getContent(lang);
 
-export default function Experience() {
   return (
     <Section
       id="experience"
-      title="Pengalaman Kerja & Organisasi"
-      subtitle="Pengalaman profesional, akademik, serta komunitas/organisasi yang membentuk karier saya."
+      title={t.experience.title}
+      subtitle={t.experience.subtitle}
     >
       <ol className="divide-y">
         {experiences.map((exp) => (
@@ -23,7 +19,7 @@ export default function Experience() {
           >
             <div className="flex flex-wrap gap-x-3 gap-y-1 font-mono text-xs leading-relaxed text-text-muted sm:block">
               <p>{exp.period}</p>
-              <p className="text-accent sm:mt-1">{typeLabels[exp.type]}</p>
+              <p className="text-accent sm:mt-1">{t.experience.types[exp.type]}</p>
             </div>
 
             <div className="min-w-0">

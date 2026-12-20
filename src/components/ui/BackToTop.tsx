@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { ArrowUpIcon } from "@/components/ui/icons";
 import { cn } from "@/lib/utils";
 
-export default function BackToTop() {
+export default function BackToTop({ label }: { label: string }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -29,7 +29,7 @@ export default function BackToTop() {
           ? "translate-y-0 opacity-100"
           : "translate-y-4 opacity-0 pointer-events-none"
       )}
-      aria-label="Back to top"
+      aria-label={label}
     >
       <ArrowUpIcon className="h-5 w-5" />
     </button>
