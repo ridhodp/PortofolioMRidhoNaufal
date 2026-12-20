@@ -60,7 +60,7 @@ def with_heading(flowables):
 
 
 def row(left, right, sub=None, desc=None, tech=None):
-    t = Table([[Paragraph(left, left_s), Paragraph(right, right_s)]], colWidths=[W * 0.70, W * 0.30])
+    t = Table([[Paragraph(left, left_s), Paragraph(right, right_s)]], colWidths=[W * 0.70, W * 0.30] if right else [W, 0])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
         ("LEFTPADDING", (0, 0), (-1, -1), 0),
@@ -134,6 +134,19 @@ row(
     "IPA - 82.32",
 )
 
+# ---- Organization -------------------------------------------------------------
+section("PENGALAMAN ORGANISASI")
+row(
+    "Esport Universitas Ahmad Dahlan - D.I. Yogyakarta, Indonesia",
+    "April 2024 - Agustus 2025",
+    "Manager Esport Divisi Game PUBG Mobile",
+    joined([
+        "Memimpin operasional dan manajemen roster divisi PUBG Mobile UAD",
+        "Menyusun jadwal latihan, strategi kompetisi, dan evaluasi performa pemain",
+        "Membawa tim Esport UAD meraih Juara 3 Turnamen PMKC (Pubg Mobile Kalijaga Championship) 2024",
+    ]),
+)
+
 # ---- Experience ---------------------------------------------------------------
 section("PENGALAMAN KERJA")
 row(
@@ -175,18 +188,6 @@ row(
     ]),
 )
 
-section("PENGALAMAN ORGANISASI")
-row(
-    "Esport Universitas Ahmad Dahlan - D.I. Yogyakarta, Indonesia",
-    "April 2024 - Agustus 2025",
-    "Manager Esport Divisi Game PUBG Mobile",
-    joined([
-        "Memimpin operasional dan manajemen roster divisi PUBG Mobile UAD",
-        "Menyusun jadwal latihan, strategi kompetisi, dan evaluasi performa pemain",
-        "Membawa tim Esport UAD meraih Juara 3 Turnamen PMKC (Pubg Mobile Kalijaga Championship) 2024",
-    ]),
-)
-
 # ---- Research -----------------------------------------------------------------
 section("PENELITIAN TUGAS AKHIR")
 row(
@@ -201,10 +202,9 @@ row(
 
 # ---- Projects (repository and live preview links live on the portfolio only) --
 section("PROYEK")
-for title, period, sub, tech, points in [
+for title, sub, tech, points in [
     (
         "Website Review Dokumen TOR &amp; RAB Berbasis AI vLLM (Jeli)",
-        "September 2026 - Sekarang",
         "Biro Perencanaan Komdigi RI",
         ["React", "TypeScript", "FastAPI", "PostgreSQL", "Celery", "Redis", "Qdrant", "vLLM", "Docker"],
         [
@@ -214,7 +214,6 @@ for title, period, sub, tech, points in [
     ),
     (
         "Sistem Informasi Buku Tamu Digital",
-        "Agustus 2025 - November 2025",
         "Diskominfostaper Kabupaten Karimun",
         ["PHP", "MySQL", "Bootstrap", "DataTables", "Dompdf"],
         [
@@ -224,7 +223,6 @@ for title, period, sub, tech, points in [
     ),
     (
         "AyatulQuran: Web App Baca Al-Qur'an dengan Asisten AI",
-        "Desember 2026",
         "Proyek Pribadi",
         ["React", "TypeScript", "Vite", "Tailwind CSS", "Google Gemini", "TanStack Query", "Zustand", "Vitest", "Vercel"],
         [
@@ -234,7 +232,7 @@ for title, period, sub, tech, points in [
         ],
     ),
 ]:
-    row(title, period, sub, joined(points), tech=tech)
+    row(title, "", sub, joined(points), tech=tech)
 
 # ---- Skills -------------------------------------------------------------------
 section("KEAHLIAN")
