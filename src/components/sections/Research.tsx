@@ -14,7 +14,7 @@ export default function Research({ lang }: { lang: Lang }) {
       {research.map((item) => (
         <article key={item.id}>
           <p className="font-mono text-xs text-text-muted">
-            {item.year} / {item.field}
+            {item.field}
           </p>
           <h3 className="mt-2 text-xl font-semibold leading-snug tracking-tight text-text-primary sm:text-2xl">
             {item.title}

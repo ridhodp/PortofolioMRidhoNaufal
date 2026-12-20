@@ -225,7 +225,6 @@ export const research: Research[] = [
     ],
     description:
       "Melakukan penelitian tugas akhir di bidang Keamanan Informasi, khususnya Penetration Testing dengan metode PTES (Penetration Testing Execution Standard) untuk menganalisis keamanan aplikasi website SMAN 1 Pundong, menguji postur pertahanan terhadap eksploitasi celah, dan merancang skema mitigasi proteksi data.",
-    year: "2025 - 2026",
   },
 ];
 

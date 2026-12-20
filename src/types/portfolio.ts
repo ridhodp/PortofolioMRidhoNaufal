@@ -53,7 +53,6 @@ export interface Research {
   field: string;
   focus: string[];
   description: string;
-  year: string;
 }
 
 export interface SkillCategory {
