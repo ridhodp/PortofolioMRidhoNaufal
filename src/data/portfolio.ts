@@ -34,7 +34,7 @@ export const personalInfo: PersonalInfo = {
   githubUrl: "https://github.com/ridhodp",
   linkedinUrl: "https://www.linkedin.com/in/m-ridho-naufal-dwinanda-pakpahan-9296662a2/",
   profileImage: "/profile-wisuda.jpg",
-  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261220c",
+  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261220d",
 };
 
 export const navItems: NavItem[] = [
@@ -232,13 +232,13 @@ export const research: Research[] = [
 export const skillCategories: SkillCategory[] = [
   {
     id: "web-development",
-    title: "Web & Software Development",
+    title: "Web & Software Developer",
     icon: "Code",
     skills: [
       "Web Developer",
       "PHP Developer",
       "Building Website",
-      "CRUD Development",
+      "CRUD Developer",
       "Database Management",
       "MySQL",
       "PostgreSQL",

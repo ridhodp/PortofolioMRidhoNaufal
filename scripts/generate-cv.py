@@ -239,8 +239,8 @@ for title, period, sub, tech, points in [
 # ---- Skills -------------------------------------------------------------------
 section("KEAHLIAN")
 skills = [
-    ("Web &amp; Software Development",
-     "Web Developer, PHP Developer, Building Website, CRUD Development, Database Management, MySQL, PostgreSQL, "
+    ("Web &amp; Software Developer",
+     "Web Developer, PHP Developer, Building Website, CRUD Developer, Database Management, MySQL, PostgreSQL, "
      "Frontend Developer, Backend Developer, Fullstack Developer, Software Engineer, Laravel Framework, React Framework, "
      "TypeScript, FastAPI, Celery &amp; Redis, Docker, Docker Compose, Caddy, GitHub Actions, DevOps Engineer, MobaXterm"),
     ("Cyber Security &amp; Pentesting",
