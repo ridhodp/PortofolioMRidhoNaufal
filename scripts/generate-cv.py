@@ -98,9 +98,11 @@ story.append(Paragraph(
     "LinkedIn: linkedin.com/in/m-ridho-naufal-dwinanda-pakpahan-9296662a2 | GitHub: github.com/ridhodp",
     contact_s,
 ))
-story.append(HRFlowable(width="100%", thickness=0.7, color="black", spaceBefore=4, spaceAfter=10))
+story.append(HRFlowable(width="100%", thickness=0.7, color="black", spaceBefore=4, spaceAfter=0))
 
-story.append(Paragraph(
+# ---- Profile ------------------------------------------------------------------
+section("PROFIL")
+story.extend(with_heading([Paragraph(
     "Lulusan S1 Teknik Informatika Universitas Ahmad Dahlan yang meraih predikat Cumlaude dengan IPK 3.54/4.00, "
     "memiliki pengalaman sebagai Junior Web Developer Intern dibidang TIK Dinas Diskominfostaper Kabupaten Karimun "
     "serta pernah menjadi peserta Maganghub Batch 2 sebagai Penelaah Teknis Kebijakan (Digitalisasi Perencanaan dan "
@@ -117,7 +119,20 @@ story.append(Paragraph(
     "sistem terdistribusi. Memiliki kemampuan problem solving, analytical thinking, komunikasi, serta adaptasi yang "
     "baik terhadap lingkungan kerja dan teknologi baru.",
     summary_s,
-))
+)]))
+
+# ---- Education ----------------------------------------------------------------
+section("PENDIDIKAN")
+row(
+    "S1 - UNIVERSITAS AHMAD DAHLAN, Kab. Bantul, Daerah Istimewa Yogyakarta, Indonesia",
+    "2022 - 2026",
+    "Teknik Informatika, Fakultas Teknologi Industri<br/>IPK 3.54/4.00 (Cumlaude)",
+)
+row(
+    "SMA atau Sederajat - SMAN 1 Karimun, Kab. Karimun, Kepulauan Riau, Indonesia",
+    "2020 - 2022",
+    "IPA - 82.32",
+)
 
 # ---- Experience ---------------------------------------------------------------
 section("PENGALAMAN KERJA")
@@ -170,19 +185,6 @@ row(
         "Menyusun jadwal latihan, strategi kompetisi, dan evaluasi performa pemain",
         "Membawa tim Esport UAD meraih Juara 3 Turnamen PMKC (Pubg Mobile Kalijaga Championship) 2024",
     ]),
-)
-
-# ---- Education ----------------------------------------------------------------
-section("PENDIDIKAN")
-row(
-    "S1 - UNIVERSITAS AHMAD DAHLAN, Kab. Bantul, Daerah Istimewa Yogyakarta, Indonesia",
-    "2022 - 2026",
-    "Teknik Informatika, Fakultas Teknologi Industri<br/>IPK 3.54/4.00 (Cumlaude)",
-)
-row(
-    "SMA atau Sederajat - SMAN 1 Karimun, Kab. Karimun, Kepulauan Riau, Indonesia",
-    "2020 - 2022",
-    "IPA - 82.32",
 )
 
 # ---- Research -----------------------------------------------------------------
