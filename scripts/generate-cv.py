@@ -285,7 +285,7 @@ row(
     "Posisi Juara 3 (Pubg Mobile Kalijaga Championship)",
     "2024",
 )
-row("Lulus Kuliah Tepat Waktu", "2026")
+row("Lulus Kuliah Tepat Waktu (3 Tahun 8 Bulan)", "2026")
 
 doc = SimpleDocTemplate(
     OUT, pagesize=letter,
