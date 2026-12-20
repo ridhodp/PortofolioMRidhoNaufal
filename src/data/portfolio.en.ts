@@ -31,7 +31,7 @@ function translate<T extends { id: string }>(items: T[], texts: Record<string, P
 export const personalInfo: PersonalInfo = {
   ...base.personalInfo,
   summary:
-    "Informatics Engineering graduate of Universitas Ahmad Dahlan with Cum Laude honors (GPA 3.54/4.00). Experienced as a Technical Policy Reviewer (Maganghub Batch 2) at the Planning Bureau of the Ministry of Communication and Digital Affairs of the Republic of Indonesia, building an AI website that reviews TOR and RAB (budget plan) documents; as a Laboratory Assistant for the Distributed Systems Practicum at Universitas Ahmad Dahlan; and as a Junior Web Developer Intern at Diskominfostaper Karimun Regency, building a Digital Guest Book System. Web Developer with a focus on Cyber Security & Penetration Testing, and Data and Artificial Intelligence, with certifications in Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, and Data Analytics Essentials (Cisco).",
+    "Informatics Engineering graduate of Universitas Ahmad Dahlan with Cum Laude honors (GPA 3.54/4.00). Experienced as a Technical Policy Reviewer (Maganghub Batch 2) at the Planning Bureau of the Ministry of Communication and Digital Affairs of the Republic of Indonesia, building an AI website that reviews TOR and RAB (budget plan) documents; as a Laboratory Assistant for the Distributed Systems Practicum at Universitas Ahmad Dahlan; and as a Junior Web Developer Intern at the Office of Communication, Informatics, Statistics and Encryption of Karimun Regency, building a Digital Guest Book System. Web Developer with a focus on Cyber Security & Penetration Testing, and Data and Artificial Intelligence, with certifications in Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, and Data Analytics Essentials (Cisco).",
   location: "Tanah Abang, Central Jakarta, Indonesia",
 };
 
@@ -87,7 +87,7 @@ export const experiences: Experience[] = translate(base.experiences, {
     ],
   },
   "junior-web-developer": {
-    organization: "Diskominfostaper Karimun Regency (Office of Communication, Informatics, Statistics and Encryption)",
+    organization: "Office of Communication, Informatics, Statistics and Encryption of Karimun Regency",
     location: "Karimun Regency, Riau Islands, Indonesia",
     period: "August 2025 - November 2025",
     description:
@@ -140,7 +140,7 @@ export const projects: Project[] = translate(base.projects, {
   },
   "digital-guest-book": {
     title: "Digital Guest Book Information System",
-    organization: "Diskominfostaper Karimun Regency",
+    organization: "Office of Communication, Informatics, Statistics and Encryption of Karimun Regency",
     description:
       "A web-based digital guest book used at the Office of Communication, Informatics, Statistics and Encryption of Karimun Regency to make recording, archiving, filtering, and reporting official visits easier and paperless.",
     features: [
@@ -219,7 +219,7 @@ export const education: Education[] = translate(base.education, {
 export const certificates: Certificate[] = translate(base.certificates, {
   "magang-diskominfostaper": {
     title: "Internship Certificate",
-    issuer: "Diskominfostaper Karimun Regency",
+    issuer: "Office of Communication, Informatics, Statistics and Encryption of Karimun Regency",
     year: "November 2025",
   },
   toefl: {

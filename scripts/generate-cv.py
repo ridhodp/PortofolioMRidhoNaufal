@@ -104,7 +104,7 @@ story.append(HRFlowable(width="100%", thickness=0.7, color="black", spaceBefore=
 section("PROFIL")
 story.extend(with_heading([Paragraph(
     "Lulusan S1 Teknik Informatika Universitas Ahmad Dahlan yang meraih predikat Cumlaude dengan IPK 3.54/4.00, "
-    "memiliki pengalaman sebagai Junior Web Developer Intern dibidang TIK Dinas Diskominfostaper Kabupaten Karimun "
+    "memiliki pengalaman sebagai Junior Web Developer Intern dibidang TIK Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Karimun "
     "serta pernah menjadi peserta Maganghub Batch 2 sebagai Penelaah Teknis Kebijakan (Digitalisasi Perencanaan dan "
     "Kemitraan) di Biro Perencanaan, Kementerian Komunikasi dan Digital Republik Indonesia. Memiliki kompetensi dalam "
     "pengembangan aplikasi berbasis website, pengelolaan database, analisis keamanan website, cloud computing "
@@ -176,7 +176,7 @@ row(
     ]),
 )
 row(
-    "Diskominfostaper Kabupaten Karimun - Kab. Karimun, Kepulauan Riau, Indonesia",
+    "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Karimun - Kab. Karimun, Kepulauan Riau, Indonesia",
     "Agustus 2025 - November 2025",
     "Junior Web Developer Intern",
     joined([
@@ -214,7 +214,7 @@ for title, sub, tech, points in [
     ),
     (
         "Sistem Informasi Buku Tamu Digital",
-        "Diskominfostaper Kabupaten Karimun",
+        "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Karimun",
         ["PHP", "MySQL", "Bootstrap", "DataTables", "Dompdf"],
         [
             "Buku tamu digital berbasis CRUD untuk pencatatan, pengarsipan, dan pelaporan kunjungan dinas secara paperless",
@@ -261,7 +261,7 @@ for label, items in skills:
 # ---- Certifications -----------------------------------------------------------
 section("SERTIFIKAT")
 for left, right, sub in [
-    ("Sertifikat Praktek Magang", "November 2025", "Diskominfostaper Kabupaten Karimun"),
+    ("Sertifikat Praktek Magang", "November 2025", "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Karimun"),
     ("Sertifikat TOEFL", "Juni 2026 - Juni 2027", "Ahmad Dahlan Language Center (ADLC)"),
     ("Sertifikat Asisten Praktikum", "Juli 2026", "Laboratorium Komputer S1 Informatika Universitas Ahmad Dahlan"),
     ("Certified Cybersecurity Educator Professional (CCEP)", "Oktober 2026", "Red Team Leaders Cybersecurity Training"),

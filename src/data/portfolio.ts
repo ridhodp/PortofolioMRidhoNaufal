@@ -25,7 +25,7 @@ export const personalInfo: PersonalInfo = {
     "Cloud Computing & AI Specialist",
   ],
   summary:
-    "Lulusan S1 Teknik Informatika Universitas Ahmad Dahlan berpredikat Cumlaude (IPK 3.54/4.00). Berpengalaman sebagai Penelaah Teknis Kebijakan (Maganghub Batch 2) di Biro Perencanaan Kementerian Komunikasi dan Digital Republik Indonesia dalam membangun website AI untuk review dokumen TOR dan RAB, Asisten Laboratorium Praktikum Sistem Terdistribusi di Universitas Ahmad Dahlan, serta Junior Web Developer Intern di Diskominfostaper Kab. Karimun dalam membangun Sistem Buku Tamu Digital. Berfokus pada Web Developer, Cyber Security & Penetration Testing, serta Data dan Artificial Intelligence, didukung sertifikasi Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, dan Data Analytics Essentials (Cisco).",
+    "Lulusan S1 Teknik Informatika Universitas Ahmad Dahlan berpredikat Cumlaude (IPK 3.54/4.00). Berpengalaman sebagai Penelaah Teknis Kebijakan (Maganghub Batch 2) di Biro Perencanaan Kementerian Komunikasi dan Digital Republik Indonesia dalam membangun website AI untuk review dokumen TOR dan RAB, Asisten Laboratorium Praktikum Sistem Terdistribusi di Universitas Ahmad Dahlan, serta Junior Web Developer Intern di Dinas Komunikasi, Informatika, Statistik dan Persandian Kab. Karimun dalam membangun Sistem Buku Tamu Digital. Berfokus pada Web Developer, Cyber Security & Penetration Testing, serta Data dan Artificial Intelligence, didukung sertifikasi Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, dan Data Analytics Essentials (Cisco).",
   email: "ridhopakpahan@gmail.com",
   phone: "085229989866",
   phoneUrl: "https://wa.me/6285229989866",
@@ -34,7 +34,7 @@ export const personalInfo: PersonalInfo = {
   githubUrl: "https://github.com/ridhodp",
   linkedinUrl: "https://www.linkedin.com/in/m-ridho-naufal-dwinanda-pakpahan-9296662a2/",
   profileImage: "/profile-wisuda.jpg",
-  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261220g",
+  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261220h",
 };
 
 export const navItems: NavItem[] = [
@@ -90,7 +90,7 @@ export const experiences: Experience[] = [
   {
     id: "junior-web-developer",
     role: "Junior Web Developer Intern",
-    organization: "Diskominfostaper Kabupaten Karimun",
+    organization: "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Karimun",
     location: "Kab. Karimun, Kepulauan Riau, Indonesia",
     period: "Agustus 2025 - November 2025",
     description:
@@ -154,7 +154,7 @@ export const projects: Project[] = [
     id: "digital-guest-book",
     title: "Sistem Informasi Buku Tamu Digital",
     category: "Web Application",
-    organization: "Diskominfostaper Kabupaten Karimun",
+    organization: "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Karimun",
     tech: ["PHP", "MySQL", "Bootstrap", "DataTables", "Dompdf"],
     description:
       "Sistem informasi buku tamu digital berbasis web yang diterapkan di Dinas Komunikasi, Informatika, Statistik dan Persandian Kab. Karimun untuk mempermudah pencatatan, pengarsipan, penyaringan, dan pelaporan kunjungan dinas secara paperless.",
@@ -352,7 +352,7 @@ export const certificates: Certificate[] = [
   {
     id: "magang-diskominfostaper",
     title: "Sertifikat Praktek Magang",
-    issuer: "Diskominfostaper Kabupaten Karimun",
+    issuer: "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Karimun",
     year: "November 2025",
     url: "/certificates/Sertifikat Penghargaan Magang - M.Ridho Naufal Dwinanda Pakpahan.pdf",
     type: "certification",
