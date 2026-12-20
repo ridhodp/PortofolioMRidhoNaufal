@@ -192,7 +192,7 @@ row(
 section("PENELITIAN TUGAS AKHIR")
 row(
     "Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES",
-    "2025 - 2026",
+    "",
     "Tugas Akhir S1 Teknik Informatika - Keamanan Informasi (Information Security)",
     "Melakukan penelitian tugas akhir di bidang Keamanan Informasi, khususnya Penetration Testing dengan metode PTES "
     "(Penetration Testing Execution Standard) untuk menganalisis keamanan aplikasi website SMAN 1 Pundong, menguji "
