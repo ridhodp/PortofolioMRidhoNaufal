@@ -239,9 +239,6 @@ export default function ProjectCard({ project, t }: { project: Project; t: UiTex
                   Repository
                 </a>
               )}
-              {showLive && project.liveDemoNote && (
-                <p className="text-xs text-text-muted">{project.liveDemoNote}</p>
-              )}
             </div>
           )}
         </div>

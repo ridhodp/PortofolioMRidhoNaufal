@@ -135,8 +135,6 @@ export const projects: Project[] = translate(base.projects, {
       "Human-in-the-Loop with Audit Trail & Role-Based Access Control",
       "VPS Deployment with Docker Compose, Caddy & GitHub Actions",
     ],
-    liveDemoNote:
-      "Demo with sample data, in Indonesian; click Masuk (Sign in), then pick a role (Satuan Kerja, ROCAN, or Super Admin). No account needed.",
   },
   "digital-guest-book": {
     title: "Digital Guest Book Information System",
@@ -150,7 +148,6 @@ export const projects: Project[] = translate(base.projects, {
       "Admin Panel for Editing Website Content Without Code",
       "Two-Level User Login (Admin & User)",
     ],
-    liveDemoNote: "Demo with sample data, in Indonesian; the admin / demo123 account is filled in automatically.",
   },
   "ayatul-quran": {
     title: "AyatulQuran: Qur'an Reading Web App with an AI Assistant",

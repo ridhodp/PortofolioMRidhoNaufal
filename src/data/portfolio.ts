@@ -147,7 +147,6 @@ export const projects: Project[] = [
     ],
     repositoryUrl: "https://github.com/ridhodp/AITF-AI-Review-TOR-dan-RAB-Maganghub",
     liveDemoUrl: "https://jeli-reviu-tor-rab-demo.vercel.app",
-    liveDemoNote: "Demo dengan data contoh; klik Masuk lalu pilih peran (Satuan Kerja, ROCAN, atau Super Admin) tanpa akun.",
     imageUrl: "/projects/tor-rab/landing.webp",
   },
   {
@@ -168,7 +167,6 @@ export const projects: Project[] = [
     repositoryUrl: "https://github.com/ridhodp/BukutamudigitaldiskominfostaperKabKarimun",
     // Static snapshot of the app with dummy data, built by deploy/build_static_demo.py in the app repo.
     liveDemoUrl: "https://bukutamu-karimun-demo.vercel.app/login.html",
-    liveDemoNote: "Demo dengan data contoh; akun admin / demo123 sudah terisi otomatis.",
     imageUrl: "/projects/guest-book/dashboard.webp",
   },
   {
