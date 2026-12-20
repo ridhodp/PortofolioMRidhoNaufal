@@ -33,7 +33,7 @@ export const personalInfo: PersonalInfo = {
   githubUrl: "https://github.com/ridhodp",
   linkedinUrl: "https://www.linkedin.com/in/m-ridho-naufal-dwinanda-pakpahan-9296662a2/",
   profileImage: "/profile-wisuda.jpg",
-  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261220b",
+  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261220c",
 };
 
 export const navItems: NavItem[] = [
@@ -57,9 +57,9 @@ export const experiences: Experience[] = [
     location: "Kota Adm. Jakarta Pusat, DKI Jakarta, Indonesia",
     period: "September 2026 - Sekarang",
     description:
-      "Peserta Maganghub Batch 2 yang berfokus pada digitalisasi perencanaan dan kemitraan. Bersama tim AITF UGM membangun AI untuk me-review dokumen TOR dan RAB Kementerian Komunikasi dan Digital Republik Indonesia, dengan hasil yang sama dengan reviewer manusia pada 87,7% butir checklist.",
+      "Peserta Maganghub Batch 2 yang berfokus pada digitalisasi perencanaan dan kemitraan. Bersama tim AITF UGM Batch 2 membangun AI untuk me-review dokumen TOR dan RAB Kementerian Komunikasi dan Digital Republik Indonesia, dengan hasil yang sama dengan reviewer manusia pada 87,7% butir checklist.",
     responsibilities: [
-      "Membantu tim AITF UGM membangun AI untuk me-review dokumen TOR dan RAB yang hasilnya sama dengan reviewer manusia pada 87,7% butir checklist, menemukan 85,7% temuan manual, dan memproses setiap pengajuan dalam rata-rata ±31 detik.",
+      "Membantu tim AITF UGM Batch 2 membangun AI untuk me-review dokumen TOR dan RAB yang hasilnya sama dengan reviewer manusia pada 87,7% butir checklist, menemukan 85,7% temuan manual, dan memproses setiap pengajuan dalam rata-rata ±31 detik.",
       "Membangun pipeline RAG (Docling, embedding E5, Qdrant hybrid dense + BM25) dan mengintegrasikan model bahasa melalui vLLM untuk menilai substansi dokumen terhadap RPJMN, Renstra, dan PMK.",
       "Melakukan fine-tuning (SFT) model dan menyusun dataset sintetis TOR untuk pelatihan dan evaluasi.",
       "Mengotomatiskan ekstraksi dokumen (PDF, DOCX, XLSX, scan), pemeriksaan kelengkapan format berbasis aturan PMK, dan pencocokan kode akun serta harga satuan dengan tabel BAS dan SBM.",

@@ -141,7 +141,7 @@ row(
     "September 2026 - Sekarang",
     "Maganghub Batch 2 Penelaah Teknis Kebijakan (Digitalisasi Perencanaan dan Kemitraan)",
     joined([
-        "Membantu team AITF UGM membangun AI untuk me-review dokumen TOR dan RAB yang hasilnya sama dengan reviewer manusia pada 87,7% butir checklist, menemukan 85,7% temuan manual, dan memproses setiap pengajuan dalam rata-rata ±31 detik",
+        "Membantu team AITF UGM Batch 2 membangun AI untuk me-review dokumen TOR dan RAB yang hasilnya sama dengan reviewer manusia pada 87,7% butir checklist, menemukan 85,7% temuan manual, dan memproses setiap pengajuan dalam rata-rata ±31 detik",
         "Membangun pipeline RAG (Docling, embedding E5, Qdrant hybrid dense + BM25) dan mengintegrasikan model bahasa melalui vLLM untuk menilai substansi dokumen terhadap RPJMN, Renstra, dan PMK",
         "Melakukan fine-tuning (SFT) model dan menyusun dataset sintetis TOR untuk pelatihan dan evaluasi",
         "Mengotomatiskan ekstraksi dokumen (PDF, DOCX, XLSX, scan), pemeriksaan kelengkapan format berbasis aturan PMK, dan pencocokan kode akun serta harga satuan dengan tabel BAS dan SBM",
@@ -261,7 +261,7 @@ for label, items in skills:
     story.append(Spacer(1, 3))
 
 # ---- Certifications -----------------------------------------------------------
-section("SERTIFIKASI")
+section("SERTIFIKAT")
 for left, right, sub in [
     ("Sertifikat Praktek Magang", "November 2025", "Diskominfostaper Kabupaten Karimun"),
     ("Sertifikat TOEFL", "Juni 2026 - Juni 2027", "Ahmad Dahlan Language Center (ADLC)"),
