@@ -25,7 +25,7 @@ export const personalInfo: PersonalInfo = {
     "Cloud Computing & AI Specialist",
   ],
   summary:
-    "Lulusan S1 Teknik Informatika Universitas Ahmad Dahlan berpredikat Cumlaude (IPK 3.54/4.00). Berpengalaman sebagai Penelaah Teknis Kebijakan (Maganghub Batch 2) di Biro Perencanaan Kementerian Komunikasi dan Digital Republik Indonesia dalam membangun website AI untuk review dokumen TOR dan RAB, Asisten Laboratorium Praktikum Sistem Terdistribusi di Universitas Ahmad Dahlan, serta Junior Web Developer Intern di Diskominfostaper Kab. Karimun dalam membangun Sistem Buku Tamu Digital. Berfokus pada Web Development, Cyber Security & Penetration Testing, serta Data dan Artificial Intelligence, didukung sertifikasi Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, dan Data Analytics Essentials (Cisco).",
+    "Lulusan S1 Teknik Informatika Universitas Ahmad Dahlan berpredikat Cumlaude (IPK 3.54/4.00). Berpengalaman sebagai Penelaah Teknis Kebijakan (Maganghub Batch 2) di Biro Perencanaan Kementerian Komunikasi dan Digital Republik Indonesia dalam membangun website AI untuk review dokumen TOR dan RAB, Asisten Laboratorium Praktikum Sistem Terdistribusi di Universitas Ahmad Dahlan, serta Junior Web Developer Intern di Diskominfostaper Kab. Karimun dalam membangun Sistem Buku Tamu Digital. Berfokus pada Web Developer, Cyber Security & Penetration Testing, serta Data dan Artificial Intelligence, didukung sertifikasi Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, dan Data Analytics Essentials (Cisco).",
   email: "ridhopakpahan@gmail.com",
   phone: "085229989866",
   phoneUrl: "https://wa.me/6285229989866",
@@ -34,7 +34,7 @@ export const personalInfo: PersonalInfo = {
   githubUrl: "https://github.com/ridhodp",
   linkedinUrl: "https://www.linkedin.com/in/m-ridho-naufal-dwinanda-pakpahan-9296662a2/",
   profileImage: "/profile-wisuda.jpg",
-  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261220f",
+  cvUrl: "/CV-Fresh Graduate S1 Teknik Informatika-M.Ridho Naufal D.P, S.Kom.pdf?v=20261220g",
 };
 
 export const navItems: NavItem[] = [
@@ -333,7 +333,7 @@ export const education: Education[] = [
     gpaScale: "4.00",
     predicate: "Cumlaude",
     description:
-      "Lulus dengan predikat Cumlaude. Berfokus pada Web Development, Keamanan Informasi, Cloud Computing, Sistem Terdistribusi, serta Artificial Intelligence (AI) dan Data. Berpengalaman sebagai Asisten Laboratorium Praktikum, Junior Web Developer, dan AI Engineer.",
+      "Lulus dengan predikat Cumlaude. Berfokus pada Web Developer, Keamanan Informasi, Cloud Computing, Sistem Terdistribusi, serta Artificial Intelligence (AI) dan Data. Berpengalaman sebagai Asisten Laboratorium Praktikum, Junior Web Developer, dan AI Engineer.",
   },
   {
     id: "sman-1-karimun",

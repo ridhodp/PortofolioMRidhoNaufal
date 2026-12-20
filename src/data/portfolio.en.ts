@@ -31,7 +31,7 @@ function translate<T extends { id: string }>(items: T[], texts: Record<string, P
 export const personalInfo: PersonalInfo = {
   ...base.personalInfo,
   summary:
-    "Informatics Engineering graduate of Universitas Ahmad Dahlan with Cum Laude honors (GPA 3.54/4.00). Experienced as a Technical Policy Reviewer (Maganghub Batch 2) at the Planning Bureau of the Ministry of Communication and Digital Affairs of the Republic of Indonesia, building an AI website that reviews TOR and RAB (budget plan) documents; as a Laboratory Assistant for the Distributed Systems Practicum at Universitas Ahmad Dahlan; and as a Junior Web Developer Intern at Diskominfostaper Karimun Regency, building a Digital Guest Book System. Focused on Web Development, Cyber Security & Penetration Testing, and Data and Artificial Intelligence, with certifications in Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, and Data Analytics Essentials (Cisco).",
+    "Informatics Engineering graduate of Universitas Ahmad Dahlan with Cum Laude honors (GPA 3.54/4.00). Experienced as a Technical Policy Reviewer (Maganghub Batch 2) at the Planning Bureau of the Ministry of Communication and Digital Affairs of the Republic of Indonesia, building an AI website that reviews TOR and RAB (budget plan) documents; as a Laboratory Assistant for the Distributed Systems Practicum at Universitas Ahmad Dahlan; and as a Junior Web Developer Intern at Diskominfostaper Karimun Regency, building a Digital Guest Book System. Web Developer with a focus on Cyber Security & Penetration Testing, and Data and Artificial Intelligence, with certifications in Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, and Data Analytics Essentials (Cisco).",
   location: "Tanah Abang, Central Jakarta, Indonesia",
 };
 
@@ -207,7 +207,7 @@ export const education: Education[] = translate(base.education, {
     field: "Faculty of Industrial Technology | Bantul Regency, Special Region of Yogyakarta",
     predicate: "Cum Laude",
     description:
-      "Graduated Cum Laude. Focused on Web Development, Information Security, Cloud Computing, Distributed Systems, and Artificial Intelligence (AI) and Data. Experienced as a Practicum Laboratory Assistant, Junior Web Developer, and AI Engineer.",
+      "Graduated Cum Laude. Web Developer with a focus on Information Security, Cloud Computing, Distributed Systems, and Artificial Intelligence (AI) and Data. Experienced as a Practicum Laboratory Assistant, Junior Web Developer, and AI Engineer.",
   },
   "sman-1-karimun": {
     degree: "Senior High School",

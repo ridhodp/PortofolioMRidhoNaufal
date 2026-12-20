@@ -111,7 +111,7 @@ story.extend(with_heading([Paragraph(
     "menggunakan Google Cloud Platform (GCP), serta Artificial Intelligence (AI). Dalam peran sebagai Penelaah Teknis "
     "Kebijakan, terlibat dalam pengembangan project website berbasis AI untuk membantu proses review dokumen TOR dan "
     "RAB. Berpengalaman membangun Sistem Informasi Buku Tamu Digital berbasis website dengan penerapan CRUD, "
-    "pengolahan data, pengelolaan database, dan integrasi fitur digital. Memiliki pemahaman dalam Web Development, "
+    "pengolahan data, pengelolaan database, dan integrasi fitur digital. Memiliki pemahaman dalam Web Developer, "
     "Database Management, Cloud Computing, Cyber Security, Security Research, dan Artificial Intelligence. "
     "Berpengalaman melakukan penelitian tugas akhir di bidang Keamanan Informasi, khususnya Penetration Testing untuk "
     "menganalisis keamanan website. Selain itu, berpengalaman sebagai Asisten Laboratorium Praktikum Sistem "

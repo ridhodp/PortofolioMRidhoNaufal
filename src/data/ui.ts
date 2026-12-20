@@ -19,13 +19,13 @@ const id = {
     // **text** is rendered bold.
     paragraphs: [
       "Saya adalah lulusan **S1 Teknik Informatika Universitas Ahmad Dahlan** dengan predikat **Cumlaude (IPK 3.54/4.00)**. Memiliki pengalaman sebagai **Penelaah Teknis Kebijakan (Maganghub Batch 2)** di Biro Perencanaan Kementerian Komunikasi dan Digital Republik Indonesia dalam membangun website AI untuk review dokumen TOR dan RAB, serta **Junior Web Developer Intern** di Diskominfostaper Kab. Karimun dalam membangun Sistem Buku Tamu Digital.",
-      "Berfokus pada Web Development, Cyber Security & Penetration Testing, serta Data dan Artificial Intelligence. Memiliki keahlian dalam pengembangan aplikasi berbasis web, pengelolaan database relasional, analisis keamanan siber, implementasi cloud computing (GCP), hingga pemanfaatan AI vLLM untuk otomasi telaah dokumen perencanaan. Didukung sertifikasi **Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, dan Data Analytics Essentials (Cisco)**.",
+      "Berfokus pada Web Developer, Cyber Security & Penetration Testing, serta Data dan Artificial Intelligence. Memiliki keahlian dalam pengembangan aplikasi berbasis web, pengelolaan database relasional, analisis keamanan siber, implementasi cloud computing (GCP), hingga pemanfaatan AI vLLM untuk otomasi telaah dokumen perencanaan. Didukung sertifikasi **Certified Cybersecurity Educator Professional (CCEP), Data Science Essentials, dan Data Analytics Essentials (Cisco)**.",
       "Didukung rekam jejak sebagai **Asisten Laboratorium Praktikum Sistem Terdistribusi UAD** dan kepemimpinan sebagai **Manager Divisi Game PUBGM Esport UAD** yang berhasil meraih Juara 3 Nasional. Memiliki kemampuan problem solving, analytical thinking, komunikasi, serta adaptasi yang cepat terhadap teknologi baru.",
     ],
     education: "Pendidikan",
     educationValue: "S1 Teknik Informatika",
     interests: "Fokus Minat",
-    interestsValue: "Web Development, Cyber Security, Data & AI",
+    interestsValue: "Web Developer, Cyber Security, Data & AI",
     location: "Domisili",
   },
   experience: {
@@ -129,13 +129,13 @@ const en: UiText = {
     subtitle: "Professional profile, academic background, and technical expertise.",
     paragraphs: [
       "I hold a **Bachelor's degree in Informatics Engineering from Universitas Ahmad Dahlan**, graduating **Cum Laude (GPA 3.54/4.00)**. I have worked as a **Technical Policy Reviewer (Maganghub Batch 2)** at the Planning Bureau of the Ministry of Communication and Digital Affairs of the Republic of Indonesia, building an AI website that reviews TOR and RAB (budget plan) documents, and as a **Junior Web Developer Intern** at Diskominfostaper Karimun Regency, building a Digital Guest Book System.",
-      "I focus on Web Development, Cyber Security & Penetration Testing, and Data and Artificial Intelligence. My skills cover web application development, relational database management, cyber security analysis, cloud computing (GCP), and using AI with vLLM to automate the review of planning documents. I am certified as a **Certified Cybersecurity Educator Professional (CCEP), and in Data Science Essentials and Data Analytics Essentials (Cisco)**.",
+      "I am a Web Developer with a focus on Cyber Security & Penetration Testing, Data, and Artificial Intelligence. My skills cover web application development, relational database management, cyber security analysis, cloud computing (GCP), and using AI with vLLM to automate the review of planning documents. I am certified as a **Certified Cybersecurity Educator Professional (CCEP), and in Data Science Essentials and Data Analytics Essentials (Cisco)**.",
       "I have also served as a **Laboratory Assistant for the Distributed Systems Practicum at UAD** and led a team as **Manager of the PUBGM Division at Esport UAD**, which won 3rd place nationally. I bring problem solving, analytical thinking, communication, and the ability to adapt quickly to new technology.",
     ],
     education: "Education",
     educationValue: "Bachelor's in Informatics Engineering",
     interests: "Interests",
-    interestsValue: "Web Development, Cyber Security, Data & AI",
+    interestsValue: "Web Developer, Cyber Security, Data & AI",
     location: "Based in",
   },
   experience: {
