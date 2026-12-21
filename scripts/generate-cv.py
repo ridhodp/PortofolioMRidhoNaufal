@@ -3,7 +3,7 @@ import sys
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.units import mm
 from reportlab.lib.styles import ParagraphStyle
-from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_RIGHT
+from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT, TA_RIGHT
 from reportlab.platypus import (
     SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, HRFlowable, KeepTogether,
 )
@@ -31,8 +31,10 @@ left_s = ParagraphStyle("left", fontName="Arial-Bold", fontSize=BODY, leading=12
 right_s = ParagraphStyle("right", fontName="Arial-Bold", fontSize=BODY, leading=12, alignment=TA_RIGHT)
 sub_s = ParagraphStyle("sub", fontName="Arial-Italic", fontSize=BODY, leading=12)
 desc_s = ParagraphStyle("desc", fontName="Arial", fontSize=BODY, leading=12.6, alignment=TA_JUSTIFY, leftIndent=8 * mm)
-# The thesis under Pendidikan sits a little further left than other descriptions.
-thesis_s = ParagraphStyle("thesis", parent=desc_s, leftIndent=4 * mm)
+# The thesis under Pendidikan lines up with the IPK and Predikat lines above it.
+thesis_s = ParagraphStyle("thesis", parent=desc_s, leftIndent=0)
+# Its title line is left-aligned: justifying a two-line title spreads the words too far apart.
+thesis_title_s = ParagraphStyle("thesis_title", parent=thesis_s, alignment=TA_LEFT)
 bullet_s = ParagraphStyle(
     "bullet", parent=desc_s, leftIndent=11 * mm, bulletIndent=7.5 * mm, bulletFontName="Arial", spaceAfter=1.5,
 )
@@ -61,7 +63,7 @@ def with_heading(flowables):
     return head + flowables
 
 
-def row(left, right, sub=None, desc=None, tech=None, desc_style=desc_s):
+def row(left, right, sub=None, desc=None, tech=None, desc_style=desc_s, note=None):
     t = Table([[Paragraph(left, left_s), Paragraph(right, right_s)]], colWidths=[W * 0.70, W * 0.30] if right else [W, 0])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
@@ -73,6 +75,8 @@ def row(left, right, sub=None, desc=None, tech=None, desc_style=desc_s):
     head = with_heading([t])
     if sub:
         head.append(Paragraph(sub, sub_s))
+    if note:
+        head.append(Paragraph(note, thesis_title_s))
     if tech:
         head.append(Paragraph(f"<b>Tech Stack:</b> {', '.join(tech)}", tech_s))
     if isinstance(desc, list):
@@ -128,14 +132,14 @@ section("PENDIDIKAN")
 row(
     "S1 - UNIVERSITAS AHMAD DAHLAN, Kab. Bantul, Daerah Istimewa Yogyakarta, Indonesia",
     "2022 - 2026",
-    "Teknik Informatika, Fakultas Teknologi Industri<br/>IPK 3.54/4.00 (Predikat: Cumlaude)",
-    "<b>Tugas Akhir:</b> Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES "
-    "(Keamanan Informasi / Information Security)<br/>"
+    "Teknik Informatika, Fakultas Teknologi Industri<br/>IPK 3.54/4.00<br/>Predikat: Cumlaude",
     "Melakukan penelitian tugas akhir di bidang Keamanan Informasi, khususnya Penetration Testing dengan metode PTES "
     "(Penetration Testing Execution Standard) untuk menganalisis keamanan aplikasi website SMAN 1 Pundong, menguji "
     "postur pertahanan terhadap eksploitasi celah, dan merancang skema mitigasi proteksi data. Fokus: Penetration "
     "Testing, Web Application Security, Vulnerability Assessment, serta Security Analysis &amp; Hardening.",
     desc_style=thesis_s,
+    note="<b>Tugas Akhir:</b> Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES "
+    "(Keamanan Informasi / Information Security)",
 )
 
 # ---- Organization -------------------------------------------------------------
