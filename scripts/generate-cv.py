@@ -126,12 +126,13 @@ section("PENDIDIKAN")
 row(
     "S1 - UNIVERSITAS AHMAD DAHLAN, Kab. Bantul, Daerah Istimewa Yogyakarta, Indonesia",
     "2022 - 2026",
-    "Teknik Informatika, Fakultas Teknologi Industri<br/>IPK 3.54/4.00 (Cumlaude)",
-)
-row(
-    "SMA atau Sederajat - SMAN 1 Karimun, Kab. Karimun, Kepulauan Riau, Indonesia",
-    "2020 - 2022",
-    "IPA - 82.32",
+    "Teknik Informatika, Fakultas Teknologi Industri<br/>IPK 3.54/4.00 (Predikat: Cumlaude)",
+    "<b>Tugas Akhir:</b> Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES "
+    "(Keamanan Informasi / Information Security)<br/>"
+    "Melakukan penelitian tugas akhir di bidang Keamanan Informasi, khususnya Penetration Testing dengan metode PTES "
+    "(Penetration Testing Execution Standard) untuk menganalisis keamanan aplikasi website SMAN 1 Pundong, menguji "
+    "postur pertahanan terhadap eksploitasi celah, dan merancang skema mitigasi proteksi data. Fokus: Penetration "
+    "Testing, Web Application Security, Vulnerability Assessment, serta Security Analysis &amp; Hardening.",
 )
 
 # ---- Organization -------------------------------------------------------------
@@ -186,18 +187,6 @@ row(
         "Mengembangkan panel admin untuk mengubah isi website tanpa mengubah kode",
         "Menerapkan login dengan dua tingkat pengguna (Admin dan User)",
     ]),
-)
-
-# ---- Research -----------------------------------------------------------------
-section("PENELITIAN TUGAS AKHIR")
-row(
-    "Analisis Keamanan Website SMAN 1 Pundong Menggunakan Metode PTES",
-    "",
-    "Tugas Akhir S1 Teknik Informatika - Keamanan Informasi (Information Security)",
-    "Melakukan penelitian tugas akhir di bidang Keamanan Informasi, khususnya Penetration Testing dengan metode PTES "
-    "(Penetration Testing Execution Standard) untuk menganalisis keamanan aplikasi website SMAN 1 Pundong, menguji "
-    "postur pertahanan terhadap eksploitasi celah, dan merancang skema mitigasi proteksi data. Fokus: Penetration "
-    "Testing, Web Application Security, Vulnerability Assessment, serta Security Analysis &amp; Hardening.",
 )
 
 # ---- Projects (repository and live preview links live on the portfolio only) --
