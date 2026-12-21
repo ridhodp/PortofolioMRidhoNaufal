@@ -31,6 +31,8 @@ left_s = ParagraphStyle("left", fontName="Arial-Bold", fontSize=BODY, leading=12
 right_s = ParagraphStyle("right", fontName="Arial-Bold", fontSize=BODY, leading=12, alignment=TA_RIGHT)
 sub_s = ParagraphStyle("sub", fontName="Arial-Italic", fontSize=BODY, leading=12)
 desc_s = ParagraphStyle("desc", fontName="Arial", fontSize=BODY, leading=12.6, alignment=TA_JUSTIFY, leftIndent=8 * mm)
+# The thesis under Pendidikan sits a little further left than other descriptions.
+thesis_s = ParagraphStyle("thesis", parent=desc_s, leftIndent=4 * mm)
 bullet_s = ParagraphStyle(
     "bullet", parent=desc_s, leftIndent=11 * mm, bulletIndent=7.5 * mm, bulletFontName="Arial", spaceAfter=1.5,
 )
@@ -59,7 +61,7 @@ def with_heading(flowables):
     return head + flowables
 
 
-def row(left, right, sub=None, desc=None, tech=None):
+def row(left, right, sub=None, desc=None, tech=None, desc_style=desc_s):
     t = Table([[Paragraph(left, left_s), Paragraph(right, right_s)]], colWidths=[W * 0.70, W * 0.30] if right else [W, 0])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
@@ -79,7 +81,7 @@ def row(left, right, sub=None, desc=None, tech=None):
         story.append(KeepTogether(head + bullets[:1]))
         story.extend(bullets[1:])
     elif desc:
-        story.append(KeepTogether(head + [Paragraph(desc, desc_s)]))
+        story.append(KeepTogether(head + [Paragraph(desc, desc_style)]))
     else:
         story.append(KeepTogether(head))
     story.append(Spacer(1, 7))
@@ -133,6 +135,7 @@ row(
     "(Penetration Testing Execution Standard) untuk menganalisis keamanan aplikasi website SMAN 1 Pundong, menguji "
     "postur pertahanan terhadap eksploitasi celah, dan merancang skema mitigasi proteksi data. Fokus: Penetration "
     "Testing, Web Application Security, Vulnerability Assessment, serta Security Analysis &amp; Hardening.",
+    desc_style=thesis_s,
 )
 
 # ---- Organization -------------------------------------------------------------
@@ -242,6 +245,7 @@ skills = [
      "Python, Analisis Data, Data Analyst, Data Visualisasi, Pemrosesan Data, Big Data, Data Entry, Data Preparation"),
     ("Core Competencies",
      "Problem Solving, Analytical Thinking, Communication, Adaptability, Team Leadership, Policy Technical Review"),
+    ("Language Skills", "English, Indonesia"),
 ]
 for label, items in skills:
     story.append(KeepTogether(with_heading([Paragraph(f"<b>{label}:</b> {items}.", skills_s)])))
